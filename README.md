@@ -26,6 +26,9 @@ docker exec -i bible-pg psql -U bible_admin -d bible -v ON_ERROR_STOP=1 < migrat
 docker exec -i bible-pg psql -U bible_admin -d bible < verify/phase2.sql
 docker exec -i bible-pg psql -U bible_admin -d bible -v ON_ERROR_STOP=1 < migrations/05_events.sql
 docker exec -i bible-pg psql -U bible_admin -d bible -v ON_ERROR_STOP=1 < migrations/06_translations.sql
+docker exec -i bible-pg psql -U bible_admin -d bible -v ON_ERROR_STOP=1 < migrations/07_sources.sql
+docker exec -i bible-pg psql -U bible_admin -d bible -v ON_ERROR_STOP=1 < migrations/08_sources_data.sql
+docker exec -i bible-pg psql -U bible_admin -d bible -v ON_ERROR_STOP=1 < migrations/09_next_verse.sql
 # licensed text, generated locally by source/gen_translations.py:
 docker exec -i bible-pg psql -U bible_admin -d bible -v ON_ERROR_STOP=1 < migrations/91_licensed_translations.sql
 ```
