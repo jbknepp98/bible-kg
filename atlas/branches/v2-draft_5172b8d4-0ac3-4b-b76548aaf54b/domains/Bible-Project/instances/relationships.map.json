@@ -1,0 +1,1817 @@
+[
+  {
+    "id": "rel-begot",
+    "name": "Person begot Person",
+    "type": "urn:atlas:ontology:bible-people:begot",
+    "instanceId": "begot-[Rid]",
+    "description": "One edge per bible.relationship row of type Begot via Connect (bible-pg/Relationships/Begot).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Begot"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-married",
+    "name": "Person married Person",
+    "type": "urn:atlas:ontology:bible-people:married",
+    "instanceId": "married-[Rid]",
+    "description": "One edge per bible.relationship row of type Married via Connect (bible-pg/Relationships/Married).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Married"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-siblingOf",
+    "name": "Person siblingOf Person",
+    "type": "urn:atlas:ontology:bible-people:siblingOf",
+    "instanceId": "siblingOf-[Rid]",
+    "description": "One edge per bible.relationship row of type SiblingOf via Connect (bible-pg/Relationships/SiblingOf).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/SiblingOf"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-halfSiblingOf",
+    "name": "Person halfSiblingOf Person",
+    "type": "urn:atlas:ontology:bible-people:halfSiblingOf",
+    "instanceId": "halfSiblingOf-[Rid]",
+    "description": "One edge per bible.relationship row of type HalfSiblingOf via Connect (bible-pg/Relationships/HalfSiblingOf).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/HalfSiblingOf"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-adopted",
+    "name": "Person adopted Person",
+    "type": "urn:atlas:ontology:bible-people:adopted",
+    "instanceId": "adopted-[Rid]",
+    "description": "One edge per bible.relationship row of type Adopted via Connect (bible-pg/Relationships/Adopted).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Adopted"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-succeeded",
+    "name": "Person succeeded Person",
+    "type": "urn:atlas:ontology:bible-people:succeeded",
+    "instanceId": "succeeded-[Rid]",
+    "description": "One edge per bible.relationship row of type Succeeded via Connect (bible-pg/Relationships/Succeeded).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Succeeded"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-anointed",
+    "name": "Person anointed Person",
+    "type": "urn:atlas:ontology:bible-people:anointed",
+    "instanceId": "anointed-[Rid]",
+    "description": "One edge per bible.relationship row of type Anointed via Connect (bible-pg/Relationships/Anointed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Anointed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-appointed",
+    "name": "Person appointed Person",
+    "type": "urn:atlas:ontology:bible-people:appointed",
+    "instanceId": "appointed-[Rid]",
+    "description": "One edge per bible.relationship row of type Appointed via Connect (bible-pg/Relationships/Appointed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Appointed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-commissioned",
+    "name": "Person commissioned Person",
+    "type": "urn:atlas:ontology:bible-people:commissioned",
+    "instanceId": "commissioned-[Rid]",
+    "description": "One edge per bible.relationship row of type Commissioned via Connect (bible-pg/Relationships/Commissioned).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Commissioned"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-served",
+    "name": "Person served Person",
+    "type": "urn:atlas:ontology:bible-people:served",
+    "instanceId": "served-[Rid]",
+    "description": "One edge per bible.relationship row of type Served via Connect (bible-pg/Relationships/Served).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Served"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-followed",
+    "name": "Person followed Person",
+    "type": "urn:atlas:ontology:bible-people:followed",
+    "instanceId": "followed-[Rid]",
+    "description": "One edge per bible.relationship row of type Followed via Connect (bible-pg/Relationships/Followed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Followed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-accompanied",
+    "name": "Person accompanied Person",
+    "type": "urn:atlas:ontology:bible-people:accompanied",
+    "instanceId": "accompanied-[Rid]",
+    "description": "One edge per bible.relationship row of type Accompanied via Connect (bible-pg/Relationships/Accompanied).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Accompanied"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-mentored",
+    "name": "Person mentored Person",
+    "type": "urn:atlas:ontology:bible-people:mentored",
+    "instanceId": "mentored-[Rid]",
+    "description": "One edge per bible.relationship row of type Mentored via Connect (bible-pg/Relationships/Mentored).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Mentored"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-opposed",
+    "name": "Person opposed Person",
+    "type": "urn:atlas:ontology:bible-people:opposed",
+    "instanceId": "opposed-[Rid]",
+    "description": "One edge per bible.relationship row of type Opposed via Connect (bible-pg/Relationships/Opposed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Opposed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-pursued",
+    "name": "Person pursued Person",
+    "type": "urn:atlas:ontology:bible-people:pursued",
+    "instanceId": "pursued-[Rid]",
+    "description": "One edge per bible.relationship row of type Pursued via Connect (bible-pg/Relationships/Pursued).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Pursued"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-defeated",
+    "name": "Person defeated Person",
+    "type": "urn:atlas:ontology:bible-people:defeated",
+    "instanceId": "defeated-[Rid]",
+    "description": "One edge per bible.relationship row of type Defeated via Connect (bible-pg/Relationships/Defeated).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Defeated"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-captured",
+    "name": "Person captured Person",
+    "type": "urn:atlas:ontology:bible-people:captured",
+    "instanceId": "captured-[Rid]",
+    "description": "One edge per bible.relationship row of type Captured via Connect (bible-pg/Relationships/Captured).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Captured"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-imprisoned",
+    "name": "Person imprisoned Person",
+    "type": "urn:atlas:ontology:bible-people:imprisoned",
+    "instanceId": "imprisoned-[Rid]",
+    "description": "One edge per bible.relationship row of type Imprisoned via Connect (bible-pg/Relationships/Imprisoned).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Imprisoned"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-exiled",
+    "name": "Person exiled Person",
+    "type": "urn:atlas:ontology:bible-people:exiled",
+    "instanceId": "exiled-[Rid]",
+    "description": "One edge per bible.relationship row of type Exiled via Connect (bible-pg/Relationships/Exiled).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Exiled"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-sentenced",
+    "name": "Person sentenced Person",
+    "type": "urn:atlas:ontology:bible-people:sentenced",
+    "instanceId": "sentenced-[Rid]",
+    "description": "One edge per bible.relationship row of type Sentenced via Connect (bible-pg/Relationships/Sentenced).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Sentenced"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-killed",
+    "name": "Person killed Person",
+    "type": "urn:atlas:ontology:bible-people:killed",
+    "instanceId": "killed-[Rid]",
+    "description": "One edge per bible.relationship row of type Killed via Connect (bible-pg/Relationships/Killed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Killed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-betrayed",
+    "name": "Person betrayed Person",
+    "type": "urn:atlas:ontology:bible-people:betrayed",
+    "instanceId": "betrayed-[Rid]",
+    "description": "One edge per bible.relationship row of type Betrayed via Connect (bible-pg/Relationships/Betrayed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Betrayed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-deceived",
+    "name": "Person deceived Person",
+    "type": "urn:atlas:ontology:bible-people:deceived",
+    "instanceId": "deceived-[Rid]",
+    "description": "One edge per bible.relationship row of type Deceived via Connect (bible-pg/Relationships/Deceived).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Deceived"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-denied",
+    "name": "Person denied Person",
+    "type": "urn:atlas:ontology:bible-people:denied",
+    "instanceId": "denied-[Rid]",
+    "description": "One edge per bible.relationship row of type Denied via Connect (bible-pg/Relationships/Denied).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Denied"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-freed",
+    "name": "Person freed Person",
+    "type": "urn:atlas:ontology:bible-people:freed",
+    "instanceId": "freed-[Rid]",
+    "description": "One edge per bible.relationship row of type Freed via Connect (bible-pg/Relationships/Freed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Freed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-rescued",
+    "name": "Person rescued Person",
+    "type": "urn:atlas:ontology:bible-people:rescued",
+    "instanceId": "rescued-[Rid]",
+    "description": "One edge per bible.relationship row of type Rescued via Connect (bible-pg/Relationships/Rescued).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Rescued"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-healed",
+    "name": "Person healed Person",
+    "type": "urn:atlas:ontology:bible-people:healed",
+    "instanceId": "healed-[Rid]",
+    "description": "One edge per bible.relationship row of type Healed via Connect (bible-pg/Relationships/Healed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Healed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-raisedFromDead",
+    "name": "Person raisedFromDead Person",
+    "type": "urn:atlas:ontology:bible-people:raisedFromDead",
+    "instanceId": "raisedFromDead-[Rid]",
+    "description": "One edge per bible.relationship row of type RaisedFromDead via Connect (bible-pg/Relationships/RaisedFromDead).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/RaisedFromDead"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-baptized",
+    "name": "Person baptized Person",
+    "type": "urn:atlas:ontology:bible-people:baptized",
+    "instanceId": "baptized-[Rid]",
+    "description": "One edge per bible.relationship row of type Baptized via Connect (bible-pg/Relationships/Baptized).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Baptized"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-blessed",
+    "name": "Person blessed Person",
+    "type": "urn:atlas:ontology:bible-people:blessed",
+    "instanceId": "blessed-[Rid]",
+    "description": "One edge per bible.relationship row of type Blessed via Connect (bible-pg/Relationships/Blessed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Blessed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-cursed",
+    "name": "Person cursed Person",
+    "type": "urn:atlas:ontology:bible-people:cursed",
+    "instanceId": "cursed-[Rid]",
+    "description": "One edge per bible.relationship row of type Cursed via Connect (bible-pg/Relationships/Cursed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Cursed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-rebuked",
+    "name": "Person rebuked Person",
+    "type": "urn:atlas:ontology:bible-people:rebuked",
+    "instanceId": "rebuked-[Rid]",
+    "description": "One edge per bible.relationship row of type Rebuked via Connect (bible-pg/Relationships/Rebuked).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/Rebuked"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  },
+  {
+    "id": "rel-wroteTo",
+    "name": "Person wroteTo Person",
+    "type": "urn:atlas:ontology:bible-people:wroteTo",
+    "instanceId": "wroteTo-[Rid]",
+    "description": "One edge per bible.relationship row of type WroteTo via Connect (bible-pg/Relationships/WroteTo).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/Relationships/WroteTo"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "Bible.Person.[From]",
+    "target": "Bible.Person.[To]"
+  }
+]

@@ -1,0 +1,585 @@
+{
+  "@context": [
+    "atlas-core.jsonld",
+    "document-core.jsonld",
+    "bible-people.jsonld",
+    "bible-text.jsonld",
+    {
+      "bible-sources": "urn:atlas:ontology:bible-sources:"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "urn:atlas:ontology:bible-sources",
+      "@type": "owl:Ontology",
+      "rdfs:label": "bible-sources Library",
+      "rdfs:comment": "Who wrote, preached or edited the documents in the graph, and the larger works they belong to: Authors (people or organizations), Works (sermons, books, commentaries, series), which documents embody which works, how works nest, who is credited with what, and which Bible passages a work expounds."
+    },
+    {
+      "@id": "bible-sources:Author",
+      "@type": "owl:Class",
+      "rdfs:label": "Author",
+      "rdfs:comment": "A person or organization credited with works or documents in the graph: preacher, author, commentator, editor, translator, transcriber. Not a person in the Bible (those are bible-people:Person). What they did is on the creditedTo relationship (ContributionRole), not in the type.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DisplayName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AlsoKnownAs"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:YearOfBirth"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:YearOfDeath"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Affiliations"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:SummaryOfLife"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:SummarySource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:AuthorId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:Honorifics"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:AuthorKind"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:Tradition"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:Denomination"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:Vocation"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:Nationality"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:WikidataId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-sources:AuthorId",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Author Id",
+      "rdfs:comment": "Stable slug for the author, lowercase with hyphens (lockridge-shadrach-meshach). Never reused.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:AuthorKind",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Author Kind",
+      "rdfs:comment": "Person or Organization.",
+      "rdfs:range": {"@id": "xsd:string"},
+      "enumType": "bible-sources:AuthorKindEnum"
+    },
+    {
+      "@id": "bible-sources:AuthorKindEnum",
+      "@type": "owl:Class",
+      "rdfs:label": "Author Kind",
+      "rdfs:comment": "Whether an author is a person or an organization credited as author.",
+      "rdfs:subClassOf": [{"@id": "atlas:NodeBase"}, {"@id": "atlas:EnumerationType"}],
+      "enumKeyType": "xsd:string",
+      "enumMembers": [
+        {"enumKey": "Person", "enumName": "Person"},
+        {"enumKey": "Organization", "enumName": "Organization"}
+      ]
+    },
+    {
+      "@id": "bible-sources:ContributionRole",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Contribution Role",
+      "rdfs:comment": "Edge data on creditedTo: Author, Preacher, Commentator, Editor, Translator, Compiler, Transcriber.",
+      "rdfs:range": {"@id": "xsd:string"},
+      "enumType": "bible-sources:ContributionRoleEnum"
+    },
+    {
+      "@id": "bible-sources:ContributionRoleEnum",
+      "@type": "owl:Class",
+      "rdfs:label": "Contribution Role",
+      "rdfs:comment": "What an author did for a work or document.",
+      "rdfs:subClassOf": [{"@id": "atlas:NodeBase"}, {"@id": "atlas:EnumerationType"}],
+      "enumKeyType": "xsd:string",
+      "enumMembers": [
+        {"enumKey": "Author", "enumName": "Author"},
+        {"enumKey": "Preacher", "enumName": "Preacher"},
+        {"enumKey": "Commentator", "enumName": "Commentator"},
+        {"enumKey": "Editor", "enumName": "Editor"},
+        {"enumKey": "Translator", "enumName": "Translator"},
+        {"enumKey": "Compiler", "enumName": "Compiler"},
+        {"enumKey": "Transcriber", "enumName": "Transcriber"}
+      ]
+    },
+    {
+      "@id": "bible-sources:CreditOrder",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Credit Order",
+      "rdfs:comment": "Edge data on creditedTo: position in the byline (1 = first).",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-sources:CreditedAs",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Credited As",
+      "rdfs:comment": "Edge data on creditedTo: the name exactly as printed on that work or document.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:DateLabel",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Date Label",
+      "rdfs:comment": "When the work was preached, written or published, as known (1976, c. 1680, 1958-1961).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:Denomination",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Denomination",
+      "rdfs:comment": "Denomination or body as known, free text.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:Honorifics",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Honorifics",
+      "rdfs:comment": "Titles and honorifics as usually printed (Rev. Dr.), kept out of the display name.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:Locator",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Locator",
+      "rdfs:comment": "Edge data on embodies: where in the work the document's content sits (pp. 112-118, 00:42:10-00:45:30, ch. 3).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:Nationality",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Nationality",
+      "rdfs:comment": "Modern country name.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:Occasion",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Occasion",
+      "rdfs:comment": "Where or why the work was delivered or written.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:PartLabel",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Part Label",
+      "rdfs:comment": "Edge data on partOf: the part's number as printed (Vol. 2, Sermon 12).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:PartOrder",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Part Order",
+      "rdfs:comment": "Edge data on partOf: position among the parent's parts (1 = first).",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-sources:PassageLabel",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Passage Label",
+      "rdfs:comment": "Edge data on expounds: the passage as a reader would cite it (Romans 8:28-39).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:Portion",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Portion",
+      "rdfs:comment": "Edge data on embodies: Complete, Excerpt, Abridgement, Transcript, Translation, Outline.",
+      "rdfs:range": {"@id": "xsd:string"},
+      "enumType": "bible-sources:PortionEnum"
+    },
+    {
+      "@id": "bible-sources:PortionEnum",
+      "@type": "owl:Class",
+      "rdfs:label": "Portion",
+      "rdfs:comment": "How much of a work a document carries, and in what form.",
+      "rdfs:subClassOf": [{"@id": "atlas:NodeBase"}, {"@id": "atlas:EnumerationType"}],
+      "enumKeyType": "xsd:string",
+      "enumMembers": [
+        {"enumKey": "Complete", "enumName": "Complete"},
+        {"enumKey": "Excerpt", "enumName": "Excerpt"},
+        {"enumKey": "Abridgement", "enumName": "Abridgement"},
+        {"enumKey": "Transcript", "enumName": "Transcript"},
+        {"enumKey": "Translation", "enumName": "Translation"},
+        {"enumKey": "Outline", "enumName": "Outline"}
+      ]
+    },
+    {
+      "@id": "bible-sources:Tradition",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Tradition",
+      "rdfs:comment": "Theological tradition (Reformed, Presbyterian, Baptist, Anglican, Lutheran, Methodist, Puritan, Pentecostal, Nondenominational, Other).",
+      "rdfs:range": {"@id": "xsd:string"},
+      "enumType": "bible-sources:TraditionEnum"
+    },
+    {
+      "@id": "bible-sources:TraditionEnum",
+      "@type": "owl:Class",
+      "rdfs:label": "Tradition",
+      "rdfs:comment": "Theological tradition an author belongs to.",
+      "rdfs:subClassOf": [{"@id": "atlas:NodeBase"}, {"@id": "atlas:EnumerationType"}],
+      "enumKeyType": "xsd:string",
+      "enumMembers": [
+        {"enumKey": "Reformed", "enumName": "Reformed"},
+        {"enumKey": "Presbyterian", "enumName": "Presbyterian"},
+        {"enumKey": "Baptist", "enumName": "Baptist"},
+        {"enumKey": "Anglican", "enumName": "Anglican"},
+        {"enumKey": "Lutheran", "enumName": "Lutheran"},
+        {"enumKey": "Methodist", "enumName": "Methodist"},
+        {"enumKey": "Puritan", "enumName": "Puritan"},
+        {"enumKey": "Pentecostal", "enumName": "Pentecostal"},
+        {"enumKey": "Nondenominational", "enumName": "Nondenominational"},
+        {"enumKey": "Other", "enumName": "Other"}
+      ]
+    },
+    {
+      "@id": "bible-sources:Vocation",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Vocation",
+      "rdfs:comment": "What the author did, separated by ' | ' (Pastor | Theologian).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:WikidataId",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Wikidata Id",
+      "rdfs:comment": "Wikidata item (Q-number) used to tell apart authors or works with the same name. Only set when verified.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:Work",
+      "@type": "owl:Class",
+      "rdfs:label": "Work",
+      "rdfs:comment": "A creation a document can carry all or part of: a sermon as preached, a book, a commentary, a series. Documents point to it with embodies; works nest with partOf; authors are credited with creditedTo.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DisplayName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AlsoKnownAs"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "document-core:Language"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:WikidataId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:WorkId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:WorkType"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:DateLabel"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:Year"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:Occasion"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:WorkSummary"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-sources:WorkId",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Work Id",
+      "rdfs:comment": "Stable slug for the work, lowercase with hyphens. Never reused.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:WorkSummary",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Work Summary",
+      "rdfs:comment": "Short curated description of the work.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:WorkType",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Work Type",
+      "rdfs:comment": "Sermon, SermonSeries, Book, Commentary, CommentarySeries, Lecture, Article, Hymn, Confession, Catechism, Letter, Course, Episode.",
+      "rdfs:range": {"@id": "xsd:string"},
+      "enumType": "bible-sources:WorkTypeEnum"
+    },
+    {
+      "@id": "bible-sources:WorkTypeEnum",
+      "@type": "owl:Class",
+      "rdfs:label": "Work Type",
+      "rdfs:comment": "What kind of creation a Work is.",
+      "rdfs:subClassOf": [{"@id": "atlas:NodeBase"}, {"@id": "atlas:EnumerationType"}],
+      "enumKeyType": "xsd:string",
+      "enumMembers": [
+        {"enumKey": "Sermon", "enumName": "Sermon"},
+        {"rdfs:label": "Sermon series", "enumKey": "SermonSeries", "enumName": "SermonSeries"},
+        {"enumKey": "Book", "enumName": "Book"},
+        {"enumKey": "Commentary", "enumName": "Commentary"},
+        {"rdfs:label": "Commentary series", "enumKey": "CommentarySeries", "enumName": "CommentarySeries"},
+        {"enumKey": "Lecture", "enumName": "Lecture"},
+        {"enumKey": "Article", "enumName": "Article"},
+        {"enumKey": "Hymn", "enumName": "Hymn"},
+        {"enumKey": "Confession", "enumName": "Confession"},
+        {"enumKey": "Catechism", "enumName": "Catechism"},
+        {"enumKey": "Letter", "enumName": "Letter"},
+        {"enumKey": "Course", "enumName": "Course"},
+        {"enumKey": "Episode", "enumName": "Episode"}
+      ]
+    },
+    {
+      "@id": "bible-sources:Year",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Year",
+      "rdfs:comment": "Four-digit year for sorting, empty when unknown (text, like the other year properties in this domain).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-sources:creditFor",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "creditFor",
+      "owl:inverseOf": {"@id": "bible-sources:creditedTo/traversal"}
+    },
+    {
+      "@id": "bible-sources:creditedTo",
+      "@type": "owl:Class",
+      "rdfs:label": "credited to",
+      "rdfs:comment": "Who is credited with a work (preacher, author, commentator) or with one document (transcriber, editor, translator), in what role and byline order, and the name as printed.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-sources:Work"}, {"@id": "document-core:Document"}]
+            }
+          }
+        },
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-sources:Author"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:ContributionRole"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:CreditOrder"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:CreditedAs"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "creditFor",
+      "inverseProperty": "bible-sources:creditFor",
+      "traversalProperty": "bible-sources:creditedTo/traversal"
+    },
+    {
+      "@id": "bible-sources:creditedTo/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "credited to",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-sources:Work"}, {"@id": "document-core:Document"}]
+        }
+      },
+      "rdfs:range": {"@id": "bible-sources:Author"}
+    },
+    {
+      "@id": "bible-sources:embodiedIn",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "embodiedIn",
+      "owl:inverseOf": {"@id": "bible-sources:embodies/traversal"}
+    },
+    {
+      "@id": "bible-sources:embodies",
+      "@type": "owl:Class",
+      "rdfs:label": "embodies",
+      "rdfs:comment": "A loaded document carries all or part of a work (complete text, excerpt, transcript, translation, outline). Physical parts inside one file stay document-core nested Documents; this links a file to the creation it comes from.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "document-core:Document"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-sources:Work"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:Portion"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:Locator"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "embodiedIn",
+      "inverseProperty": "bible-sources:embodiedIn",
+      "traversalProperty": "bible-sources:embodies/traversal"
+    },
+    {
+      "@id": "bible-sources:embodies/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "embodies",
+      "rdfs:domain": {"@id": "document-core:Document"},
+      "rdfs:range": {"@id": "bible-sources:Work"}
+    },
+    {
+      "@id": "bible-sources:expoundedIn",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "expoundedIn",
+      "owl:inverseOf": {"@id": "bible-sources:expounds/traversal"}
+    },
+    {
+      "@id": "bible-sources:expounds",
+      "@type": "owl:Class",
+      "rdfs:label": "expounds",
+      "rdfs:comment": "The Bible passage a sermon or commentary treats (its text), as a book, chapter or verse. Not used for passing quotations, which are Mention spans in the document.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-sources:Work"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-text:Book"}, {"@id": "bible-text:Chapter"}, {"@id": "bible-text:Verse"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:PassageLabel"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "expoundedIn",
+      "inverseProperty": "bible-sources:expoundedIn",
+      "traversalProperty": "bible-sources:expounds/traversal"
+    },
+    {
+      "@id": "bible-sources:expounds/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "expounds",
+      "rdfs:domain": {"@id": "bible-sources:Work"},
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-text:Book"}, {"@id": "bible-text:Chapter"}, {"@id": "bible-text:Verse"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-sources:hasPart",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "hasPart",
+      "owl:inverseOf": {"@id": "bible-sources:partOf/traversal"}
+    },
+    {
+      "@id": "bible-sources:partOf",
+      "@type": "owl:Class",
+      "rdfs:label": "part of",
+      "rdfs:comment": "A work is part of a larger work: a sermon in a series, a volume in a set, a chapter in a book.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-sources:Work"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-sources:Work"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:PartLabel"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-sources:PartOrder"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "hasPart",
+      "inverseProperty": "bible-sources:hasPart",
+      "traversalProperty": "bible-sources:partOf/traversal"
+    },
+    {
+      "@id": "bible-sources:partOf/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "part of",
+      "rdfs:domain": {"@id": "bible-sources:Work"},
+      "rdfs:range": {"@id": "bible-sources:Work"}
+    }
+  ]
+}

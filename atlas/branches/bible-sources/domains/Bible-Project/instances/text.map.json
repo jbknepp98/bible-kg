@@ -1,0 +1,788 @@
+[
+  {
+    "id": "books",
+    "name": "Books",
+    "type": "urn:atlas:ontology:bible-text:Book",
+    "instanceId": "Bible.Book.[Id]",
+    "label": "[Nm]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Books"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "Nm",
+        "data": "[p.name]",
+        "wrap": false
+      },
+      {
+        "name": "BookId",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.name]",
+        "wrap": false
+      },
+      {
+        "name": "ShortName",
+        "data": "[p.short_name]",
+        "wrap": false
+      },
+      {
+        "name": "BookOrder",
+        "data": "[p.book_order]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "Division",
+        "data": "[p.division]",
+        "wrap": false
+      },
+      {
+        "name": "Genre",
+        "data": "[p.genre]",
+        "wrap": false
+      },
+      {
+        "name": "OriginalLanguage",
+        "data": "[p.original_language]",
+        "wrap": false
+      },
+      {
+        "name": "ChapterCount",
+        "data": "[p.chapter_count]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "AuthorTraditional",
+        "data": "[p.author_traditional]",
+        "wrap": false
+      },
+      {
+        "name": "AuthorshipConfidence",
+        "data": "[p.authorship_confidence]",
+        "wrap": false
+      },
+      {
+        "name": "DatingBasis",
+        "data": "[p.dating_basis]",
+        "wrap": false
+      },
+      {
+        "name": "Summary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "CompositionYearStart",
+        "data": "[p.composition_year_start]",
+        "wrap": false
+      },
+      {
+        "name": "CompositionYearEnd",
+        "data": "[p.composition_year_end]",
+        "wrap": false
+      },
+      {
+        "name": "CompositionDateLabel",
+        "data": "[p.composition_date_label]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-text:BookId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BookId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Name": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Name]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:ShortName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ShortName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:BookOrder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BookOrder]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:Division": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Division]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:Genre": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Genre]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:OriginalLanguage": [
+        {
+          "type": "StaticStrategy",
+          "value": "[OriginalLanguage]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:ChapterCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ChapterCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:AuthorTraditional": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AuthorTraditional]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:AuthorshipConfidence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AuthorshipConfidence]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:DatingBasis": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DatingBasis]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Summary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Summary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:CompositionYearStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[CompositionYearStart]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:CompositionYearEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[CompositionYearEnd]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:CompositionDateLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[CompositionDateLabel]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "testament-contains-books",
+    "name": "Testament contains Books",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-[T]Testament-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Books",
+        "transforms": {
+          "testament": {
+            "regex": "^(?\u003CT\u003EOld|New) Testament$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "T",
+        "data": "[p.T]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.[T]Testament",
+    "target": "Bible.Book.[Id]"
+  },
+  {
+    "id": "chapters",
+    "name": "Chapters",
+    "type": "urn:atlas:ontology:bible-text:Chapter",
+    "instanceId": "Bible.Book.[B].[C]",
+    "label": "[Bn] [C]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Chapters/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "B",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "C",
+        "data": "[p.chapter_number]",
+        "wrap": false
+      },
+      {
+        "name": "Bn",
+        "data": "[p.book_name]",
+        "wrap": false
+      },
+      {
+        "name": "ChapterId",
+        "data": "[p.chapter_id]",
+        "wrap": false
+      },
+      {
+        "name": "ChapterNumber",
+        "data": "[p.chapter_number]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-text:ChapterId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ChapterId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:ChapterNumber": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ChapterNumber]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "book-contains-chapters",
+    "name": "Book contains Chapters",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-[B]-[C]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Chapters/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "B",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "C",
+        "data": "[p.chapter_number]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Book.[B]",
+    "target": "Bible.Book.[B].[C]"
+  },
+  {
+    "id": "verses-dated",
+    "name": "Verses with an approximate year",
+    "type": "urn:atlas:ontology:bible-text:Verse",
+    "instanceId": "Bible.Book.[B].[C].[V]",
+    "label": "[Ref]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/VersesDated/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "B",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "C",
+        "data": "[p.chapter_number]",
+        "wrap": false
+      },
+      {
+        "name": "V",
+        "data": "[p.verse_number]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[p.reference_label]",
+        "wrap": false
+      },
+      {
+        "name": "VerseId",
+        "data": "[p.verse_id]",
+        "wrap": false
+      },
+      {
+        "name": "VerseSort",
+        "data": "[p.verse_sort]",
+        "wrap": false
+      },
+      {
+        "name": "ReferenceLabel",
+        "data": "[p.reference_label]",
+        "wrap": false
+      },
+      {
+        "name": "ChapterNumber",
+        "data": "[p.chapter_number]",
+        "wrap": false
+      },
+      {
+        "name": "VerseNumber",
+        "data": "[p.verse_number]",
+        "wrap": false
+      },
+      {
+        "name": "DatingBasis",
+        "data": "[p.dating_basis]",
+        "wrap": false
+      },
+      {
+        "name": "TextKjv",
+        "data": "[p.text_kjv]",
+        "wrap": false
+      },
+      {
+        "name": "ApproxYear",
+        "data": "[p.approx_year]",
+        "wrap": false
+      },
+      {
+        "name": "TextEsv",
+        "data": "[p.text_esv]",
+        "wrap": false
+      },
+      {
+        "name": "EsvNote",
+        "data": "[p.esv_note]",
+        "wrap": false
+      },
+      {
+        "name": "TextBsb",
+        "data": "[p.text_bsb]",
+        "wrap": false
+      },
+      {
+        "name": "BsbNote",
+        "data": "[p.bsb_note]",
+        "wrap": false
+      },
+      {
+        "name": "TextNet",
+        "data": "[p.text_net]",
+        "wrap": false
+      },
+      {
+        "name": "NetNote",
+        "data": "[p.net_note]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-text:VerseId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:VerseSort": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseSort]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:ReferenceLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ReferenceLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:ChapterNumber": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ChapterNumber]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:VerseNumber": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseNumber]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:DatingBasis": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DatingBasis]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:TextKjv": [
+        {
+          "type": "StaticStrategy",
+          "value": "[TextKjv]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:ApproxYear": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ApproxYear]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:TextEsv": [
+        {
+          "type": "StaticStrategy",
+          "value": "[TextEsv]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:EsvNote": [
+        {
+          "type": "StaticStrategy",
+          "value": "[EsvNote]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:TextBsb": [
+        {
+          "type": "StaticStrategy",
+          "value": "[TextBsb]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:BsbNote": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BsbNote]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:TextNet": [
+        {
+          "type": "StaticStrategy",
+          "value": "[TextNet]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:NetNote": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NetNote]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "verses-undated",
+    "name": "Verses without a year",
+    "type": "urn:atlas:ontology:bible-text:Verse",
+    "instanceId": "Bible.Book.[B].[C].[V]",
+    "label": "[Ref]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/VersesUndated/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "B",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "C",
+        "data": "[p.chapter_number]",
+        "wrap": false
+      },
+      {
+        "name": "V",
+        "data": "[p.verse_number]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[p.reference_label]",
+        "wrap": false
+      },
+      {
+        "name": "VerseId",
+        "data": "[p.verse_id]",
+        "wrap": false
+      },
+      {
+        "name": "VerseSort",
+        "data": "[p.verse_sort]",
+        "wrap": false
+      },
+      {
+        "name": "ReferenceLabel",
+        "data": "[p.reference_label]",
+        "wrap": false
+      },
+      {
+        "name": "ChapterNumber",
+        "data": "[p.chapter_number]",
+        "wrap": false
+      },
+      {
+        "name": "VerseNumber",
+        "data": "[p.verse_number]",
+        "wrap": false
+      },
+      {
+        "name": "DatingBasis",
+        "data": "[p.dating_basis]",
+        "wrap": false
+      },
+      {
+        "name": "TextKjv",
+        "data": "[p.text_kjv]",
+        "wrap": false
+      },
+      {
+        "name": "TextEsv",
+        "data": "[p.text_esv]",
+        "wrap": false
+      },
+      {
+        "name": "EsvNote",
+        "data": "[p.esv_note]",
+        "wrap": false
+      },
+      {
+        "name": "TextBsb",
+        "data": "[p.text_bsb]",
+        "wrap": false
+      },
+      {
+        "name": "BsbNote",
+        "data": "[p.bsb_note]",
+        "wrap": false
+      },
+      {
+        "name": "TextNet",
+        "data": "[p.text_net]",
+        "wrap": false
+      },
+      {
+        "name": "NetNote",
+        "data": "[p.net_note]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-text:VerseId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:VerseSort": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseSort]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:ReferenceLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ReferenceLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:ChapterNumber": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ChapterNumber]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:VerseNumber": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseNumber]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:DatingBasis": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DatingBasis]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:TextKjv": [
+        {
+          "type": "StaticStrategy",
+          "value": "[TextKjv]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:TextEsv": [
+        {
+          "type": "StaticStrategy",
+          "value": "[TextEsv]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:EsvNote": [
+        {
+          "type": "StaticStrategy",
+          "value": "[EsvNote]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:TextBsb": [
+        {
+          "type": "StaticStrategy",
+          "value": "[TextBsb]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:BsbNote": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BsbNote]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:TextNet": [
+        {
+          "type": "StaticStrategy",
+          "value": "[TextNet]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:NetNote": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NetNote]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "chapter-contains-verses-dated",
+    "name": "Chapter contains dated Verses",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-[B]-[C]-[V]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/VersesDated/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "B",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "C",
+        "data": "[p.chapter_number]",
+        "wrap": false
+      },
+      {
+        "name": "V",
+        "data": "[p.verse_number]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Book.[B].[C]",
+    "target": "Bible.Book.[B].[C].[V]"
+  },
+  {
+    "id": "chapter-contains-verses-undated",
+    "name": "Chapter contains undated Verses",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-[B]-[C]-[V]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/VersesUndated/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "B",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "C",
+        "data": "[p.chapter_number]",
+        "wrap": false
+      },
+      {
+        "name": "V",
+        "data": "[p.verse_number]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Book.[B].[C]",
+    "target": "Bible.Book.[B].[C].[V]"
+  },
+  {
+    "id": "book-written-by",
+    "name": "Book written by Person",
+    "type": "urn:atlas:ontology:bible-text:writtenBy",
+    "instanceId": "writtenBy-[B]-[Pid]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/BookWriters"
+      }
+    },
+    "map": [
+      {
+        "name": "B",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "Pid",
+        "data": "[p.person_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Book.[B]",
+    "target": "Bible.Person.[Pid]"
+  }
+]

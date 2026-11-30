@@ -1,0 +1,1847 @@
+[
+  {
+    "id": "spiritual-beings-folder",
+    "name": "Spiritual Beings folder",
+    "type": "urn:atlas:ontology:atlas-common:Folder",
+    "instanceId": "Bible.SpiritualBeings",
+    "label": "Spiritual Beings"
+  },
+  {
+    "id": "bible-contains-spiritual-beings",
+    "name": "Bible contains Spiritual Beings",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Bible-SpiritualBeings",
+    "source": "Bible",
+    "target": "Bible.SpiritualBeings"
+  },
+  {
+    "id": "spiritual-beings",
+    "name": "Spiritual Beings",
+    "type": "urn:atlas:ontology:bible-people:SpiritualBeing",
+    "instanceId": "Bible.Spirit.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of bible.v_atlas_spiritual_being via Connect (bible-pg/SpiritualBeings).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/SpiritualBeings"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.being_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "BeingId",
+        "data": "[p.being_id]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "BeingKind",
+        "data": "[p.being_kind]",
+        "wrap": false
+      },
+      {
+        "name": "NameStatus",
+        "data": "[p.name_status]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "BeingSummary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:BeingId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingKind": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingKind]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:NameStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NameStatus]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingSummary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingSummary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "spiritual-beings-contained",
+    "name": "Spiritual Beings folder contains beings",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-SpiritualBeings-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/SpiritualBeings"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.being_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.SpiritualBeings",
+    "target": "Bible.Spirit.[Id]"
+  },
+  {
+    "id": "srel-opposed",
+    "name": "Spiritual opposed",
+    "type": "urn:atlas:ontology:bible-people:opposed",
+    "instanceId": "opposed-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type Opposed via Connect (bible-pg/SpiritualRelationships/Opposed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/Opposed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-appearedTo",
+    "name": "Spiritual appearedTo",
+    "type": "urn:atlas:ontology:bible-people:appearedTo",
+    "instanceId": "appearedTo-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type AppearedTo via Connect (bible-pg/SpiritualRelationships/AppearedTo).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/AppearedTo"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-worshipped",
+    "name": "Spiritual worshipped",
+    "type": "urn:atlas:ontology:bible-people:worshipped",
+    "instanceId": "worshipped-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type Worshipped via Connect (bible-pg/SpiritualRelationships/Worshipped).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/Worshipped"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-possessed",
+    "name": "Spiritual possessed",
+    "type": "urn:atlas:ontology:bible-people:possessed",
+    "instanceId": "possessed-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type Possessed via Connect (bible-pg/SpiritualRelationships/Possessed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/Possessed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-castOut",
+    "name": "Spiritual castOut",
+    "type": "urn:atlas:ontology:bible-people:castOut",
+    "instanceId": "castOut-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type CastOut via Connect (bible-pg/SpiritualRelationships/CastOut).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/CastOut"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-announcedTo",
+    "name": "Spiritual announcedTo",
+    "type": "urn:atlas:ontology:bible-people:announcedTo",
+    "instanceId": "announcedTo-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type AnnouncedTo via Connect (bible-pg/SpiritualRelationships/AnnouncedTo).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/AnnouncedTo"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-rescued",
+    "name": "Spiritual rescued",
+    "type": "urn:atlas:ontology:bible-people:rescued",
+    "instanceId": "rescued-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type Rescued via Connect (bible-pg/SpiritualRelationships/Rescued).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/Rescued"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-afflicted",
+    "name": "Spiritual afflicted",
+    "type": "urn:atlas:ontology:bible-people:afflicted",
+    "instanceId": "afflicted-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type Afflicted via Connect (bible-pg/SpiritualRelationships/Afflicted).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/Afflicted"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-ministeredTo",
+    "name": "Spiritual ministeredTo",
+    "type": "urn:atlas:ontology:bible-people:ministeredTo",
+    "instanceId": "ministeredTo-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type MinisteredTo via Connect (bible-pg/SpiritualRelationships/MinisteredTo).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/MinisteredTo"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-freed",
+    "name": "Spiritual freed",
+    "type": "urn:atlas:ontology:bible-people:freed",
+    "instanceId": "freed-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type Freed via Connect (bible-pg/SpiritualRelationships/Freed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/Freed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-tempted",
+    "name": "Spiritual tempted",
+    "type": "urn:atlas:ontology:bible-people:tempted",
+    "instanceId": "tempted-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type Tempted via Connect (bible-pg/SpiritualRelationships/Tempted).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/Tempted"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-deceived",
+    "name": "Spiritual deceived",
+    "type": "urn:atlas:ontology:bible-people:deceived",
+    "instanceId": "deceived-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type Deceived via Connect (bible-pg/SpiritualRelationships/Deceived).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/Deceived"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-rebuked",
+    "name": "Spiritual rebuked",
+    "type": "urn:atlas:ontology:bible-people:rebuked",
+    "instanceId": "rebuked-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type Rebuked via Connect (bible-pg/SpiritualRelationships/Rebuked).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/Rebuked"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-killed",
+    "name": "Spiritual killed",
+    "type": "urn:atlas:ontology:bible-people:killed",
+    "instanceId": "killed-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type Killed via Connect (bible-pg/SpiritualRelationships/Killed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/Killed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-accused",
+    "name": "Spiritual accused",
+    "type": "urn:atlas:ontology:bible-people:accused",
+    "instanceId": "accused-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type Accused via Connect (bible-pg/SpiritualRelationships/Accused).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/Accused"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "srel-blessed",
+    "name": "Spiritual blessed",
+    "type": "urn:atlas:ontology:bible-people:blessed",
+    "instanceId": "blessed-s[Rid]",
+    "description": "One edge per bible.spiritual_relationship row of type Blessed via Connect (bible-pg/SpiritualRelationships/Blessed).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/SpiritualRelationships/Blessed"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "angels",
+    "name": "Angels",
+    "type": "urn:atlas:ontology:bible-people:Angel",
+    "instanceId": "Bible.Spirit.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of the Angel view via Connect (bible-pg/Angels).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Angels"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.being_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "BeingId",
+        "data": "[p.being_id]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "BeingKind",
+        "data": "[p.being_kind]",
+        "wrap": false
+      },
+      {
+        "name": "NameStatus",
+        "data": "[p.name_status]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "BeingSummary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "Rank",
+        "data": "[p.rank]",
+        "wrap": false
+      },
+      {
+        "name": "Mission",
+        "data": "[p.mission]",
+        "wrap": false
+      },
+      {
+        "name": "AppearedAs",
+        "data": "[p.appeared_as]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:BeingId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingKind": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingKind]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:NameStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NameStatus]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingSummary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingSummary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Rank": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Rank]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Mission": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Mission]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearedAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearedAs]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "angels-contained",
+    "name": "Spiritual Beings folder contains Angels",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-SpiritualBeings-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Angels"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.being_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.SpiritualBeings",
+    "target": "Bible.Spirit.[Id]"
+  },
+  {
+    "id": "demons",
+    "name": "Demons",
+    "type": "urn:atlas:ontology:bible-people:Demon",
+    "instanceId": "Bible.Spirit.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of the Demon view via Connect (bible-pg/Demons).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Demons"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.being_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "BeingId",
+        "data": "[p.being_id]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "BeingKind",
+        "data": "[p.being_kind]",
+        "wrap": false
+      },
+      {
+        "name": "NameStatus",
+        "data": "[p.name_status]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "BeingSummary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "Affliction",
+        "data": "[p.affliction]",
+        "wrap": false
+      },
+      {
+        "name": "HostCount",
+        "data": "[p.host_count]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:BeingId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingKind": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingKind]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:NameStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NameStatus]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingSummary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingSummary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Affliction": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Affliction]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:HostCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[HostCount]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "demons-contained",
+    "name": "Spiritual Beings folder contains Demons",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-SpiritualBeings-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Demons"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.being_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.SpiritualBeings",
+    "target": "Bible.Spirit.[Id]"
+  },
+  {
+    "id": "principalities",
+    "name": "Principalities",
+    "type": "urn:atlas:ontology:bible-people:Principality",
+    "instanceId": "Bible.Spirit.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of the Principality view via Connect (bible-pg/Principalities).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Principalities"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.being_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "BeingId",
+        "data": "[p.being_id]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "BeingKind",
+        "data": "[p.being_kind]",
+        "wrap": false
+      },
+      {
+        "name": "NameStatus",
+        "data": "[p.name_status]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "BeingSummary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "Realm",
+        "data": "[p.realm]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:BeingId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingKind": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingKind]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:NameStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NameStatus]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingSummary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingSummary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Realm": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Realm]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "principalities-contained",
+    "name": "Spiritual Beings folder contains Principalities",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-SpiritualBeings-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Principalities"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.being_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.SpiritualBeings",
+    "target": "Bible.Spirit.[Id]"
+  },
+  {
+    "id": "false-gods",
+    "name": "FalseGods",
+    "type": "urn:atlas:ontology:bible-people:FalseGod",
+    "instanceId": "Bible.Spirit.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of the FalseGod view via Connect (bible-pg/FalseGods).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/FalseGods"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.being_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "BeingId",
+        "data": "[p.being_id]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "BeingKind",
+        "data": "[p.being_kind]",
+        "wrap": false
+      },
+      {
+        "name": "NameStatus",
+        "data": "[p.name_status]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "BeingSummary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "Culture",
+        "data": "[p.culture]",
+        "wrap": false
+      },
+      {
+        "name": "Domain",
+        "data": "[p.domain]",
+        "wrap": false
+      },
+      {
+        "name": "CultCenter",
+        "data": "[p.cult_center]",
+        "wrap": false
+      },
+      {
+        "name": "Practices",
+        "data": "[p.practices]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:BeingId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingKind": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingKind]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:NameStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NameStatus]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingSummary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingSummary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Culture": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Culture]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Domain": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Domain]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:CultCenter": [
+        {
+          "type": "StaticStrategy",
+          "value": "[CultCenter]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Practices": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Practices]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "false-gods-contained",
+    "name": "Spiritual Beings folder contains FalseGods",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-SpiritualBeings-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/FalseGods"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.being_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.SpiritualBeings",
+    "target": "Bible.Spirit.[Id]"
+  }
+]

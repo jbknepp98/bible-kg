@@ -1,0 +1,16 @@
+{
+  "@context": [
+    "../../libraries/atlas-core.jsonld",
+    "../../libraries/bible-people.jsonld",
+    "../../libraries/atlas-common.jsonld",
+    "../../libraries/bible-places.jsonld",
+    "../../libraries/bible-text.jsonld",
+    "../../libraries/bible-events.jsonld",
+    {
+      "bible-project": "urn:atlas:ontology:bible-project:"
+    }
+  ],
+  "@graph": [
+    {}
+  ]
+}

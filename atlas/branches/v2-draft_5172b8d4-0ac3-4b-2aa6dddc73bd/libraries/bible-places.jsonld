@@ -1,0 +1,388 @@
+{
+  "@context": [
+    "atlas-core.jsonld",
+    "bible-people.jsonld",
+    "atlas-common.jsonld",
+    {
+      "bible-places": "urn:atlas:ontology:bible-places:"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "urn:atlas:ontology:bible-places",
+      "@type": "owl:Ontology",
+      "rdfs:label": "bible-places Library",
+      "rdfs:comment": "Places named in the Bible (from Theographic Bible Metadata, CC BY-SA 4.0): cities, regions, mountains, waters and landmarks with coordinates and identification status, how places relate to each other, and where people were born, died and travelled."
+    },
+    {
+      "@id": "bible-places:CoordinateSource",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Coordinate Source",
+      "rdfs:comment": "Where Latitude/Longitude come from (Theographic).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:EsvName",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "ESV Name",
+      "rdfs:comment": "Spelling in the English Standard Version.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:FeatureSubType",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Feature Sub-Type",
+      "rdfs:comment": "Finer classification from Theographic where given (e.g. River, Spring, Tribe).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:FeatureType",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Feature Type",
+      "rdfs:comment": "City, Region, Landmark, Mountain, Water, Valley, Island, Path or Unknown.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:IdentificationStatus",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Identification Status",
+      "rdfs:comment": "Verified, Unverified, Not identifiable or Unknown. Map views must show this: never draw an unverified site like a verified one.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:KjvName",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "KJV Name",
+      "rdfs:comment": "Spelling in the King James Version.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:Latitude",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Latitude",
+      "rdfs:comment": "Theographic's chosen latitude (WGS84 degrees). Absent for 31 unlocated places. Always read with LocationPrecision and IdentificationStatus.",
+      "rdfs:range": {"@id": "xsd:double"}
+    },
+    {
+      "@id": "bible-places:LocationPrecision",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Location Precision",
+      "rdfs:comment": "How precisely the coordinates locate the place: Precise, Center, Rough, Related-Within, Related-Surrounding, Unlocated or Unknown.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:Longitude",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Longitude",
+      "rdfs:comment": "Theographic's chosen longitude (WGS84 degrees). Absent for 31 unlocated places.",
+      "rdfs:range": {"@id": "xsd:double"}
+    },
+    {
+      "@id": "bible-places:ModernCountry",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Modern Country",
+      "rdfs:comment": "Present-day country (to be curated; politically sensitive, record the convention used when filling it).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:ModernName",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Modern Name",
+      "rdfs:comment": "Present-day name of the site (to be curated).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:Name",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Name",
+      "rdfs:comment": "The place's name as written (not unique: there are five Ramahs). DisplayName is the unique, qualified form.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:Notes",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Notes",
+      "rdfs:comment": "Free-text notes from the source.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:OpenBibleLatitude",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "OpenBible Latitude",
+      "rdfs:comment": "Latitude proposed by OpenBible.info, kept separately for comparison.",
+      "rdfs:range": {"@id": "xsd:double"}
+    },
+    {
+      "@id": "bible-places:OpenBibleLongitude",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "OpenBible Longitude",
+      "rdfs:comment": "Longitude proposed by OpenBible.info, kept separately for comparison.",
+      "rdfs:range": {"@id": "xsd:double"}
+    },
+    {
+      "@id": "bible-places:Place",
+      "@type": "owl:Class",
+      "rdfs:label": "Place",
+      "rdfs:comment": "A place named in scripture: city, region, mountain, water, valley, island, path or landmark (FeatureType says which; it is a property, not a subtype). Coordinates are approximate: always read LocationPrecision and IdentificationStatus with them.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:PlaceId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:Name"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DisplayName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:KjvName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:EsvName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AlsoKnownAs"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:FeatureType"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:FeatureSubType"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:Latitude"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:Longitude"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:CoordinateSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:OpenBibleLatitude"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:OpenBibleLongitude"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:LocationPrecision"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:IdentificationStatus"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:ModernName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:ModernCountry"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:Notes"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Testament"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:VerseCount"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:FirstReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:Summary"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:SummarySource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-places:PlaceId",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Place Id",
+      "rdfs:comment": "Stable Theographic place key, e.g. jerusalem_636. Use it to join, never the name.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:Summary",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Summary",
+      "rdfs:comment": "Short description (Easton's Bible Dictionary where available).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-places:birthplaceOf",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "birthplaceOf",
+      "owl:inverseOf": {"@id": "bible-places:bornIn/traversal"}
+    },
+    {
+      "@id": "bible-places:bornIn",
+      "@type": "owl:Class",
+      "rdfs:label": "born in",
+      "rdfs:comment": "Subject person was born in the place.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-places:Place"}}
+      ],
+      "inverseName": "birthplaceOf",
+      "inverseProperty": "bible-places:birthplaceOf",
+      "traversalProperty": "bible-places:bornIn/traversal"
+    },
+    {
+      "@id": "bible-places:bornIn/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "born in",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-places:Place"}
+    },
+    {
+      "@id": "bible-places:deathplaceOf",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "deathplaceOf",
+      "owl:inverseOf": {"@id": "bible-places:diedIn/traversal"}
+    },
+    {
+      "@id": "bible-places:diedIn",
+      "@type": "owl:Class",
+      "rdfs:label": "died in",
+      "rdfs:comment": "Subject person died in the place.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-places:Place"}}
+      ],
+      "inverseName": "deathplaceOf",
+      "inverseProperty": "bible-places:deathplaceOf",
+      "traversalProperty": "bible-places:diedIn/traversal"
+    },
+    {
+      "@id": "bible-places:diedIn/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "died in",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-places:Place"}
+    },
+    {
+      "@id": "bible-places:hasPart",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "hasPart",
+      "owl:inverseOf": {"@id": "bible-places:partOf/traversal"}
+    },
+    {
+      "@id": "bible-places:near",
+      "@type": "owl:Class",
+      "rdfs:label": "near",
+      "rdfs:comment": "The two places are close to each other. Symmetric: stored once per pair.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-places:Place"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-places:Place"}}
+      ],
+      "traversalProperty": "bible-places:near/traversal"
+    },
+    {
+      "@id": "bible-places:near/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "near",
+      "rdfs:domain": {"@id": "bible-places:Place"},
+      "rdfs:range": {"@id": "bible-places:Place"}
+    },
+    {
+      "@id": "bible-places:partOf",
+      "@type": "owl:Class",
+      "rdfs:label": "part of",
+      "rdfs:comment": "Subject place lies within the object (a city in a tribal territory, a gate in Jerusalem).",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-places:Place"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-places:Place"}}
+      ],
+      "inverseName": "hasPart",
+      "inverseProperty": "bible-places:hasPart",
+      "traversalProperty": "bible-places:partOf/traversal"
+    },
+    {
+      "@id": "bible-places:partOf/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "part of",
+      "rdfs:domain": {"@id": "bible-places:Place"},
+      "rdfs:range": {"@id": "bible-places:Place"}
+    },
+    {
+      "@id": "bible-places:visited",
+      "@type": "owl:Class",
+      "rdfs:label": "visited",
+      "rdfs:comment": "Subject person is recorded as being at or travelling to the place.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-places:Place"}}
+      ],
+      "inverseName": "visitedBy",
+      "inverseProperty": "bible-places:visitedBy",
+      "traversalProperty": "bible-places:visited/traversal"
+    },
+    {
+      "@id": "bible-places:visited/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "visited",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-places:Place"}
+    },
+    {
+      "@id": "bible-places:visitedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "visitedBy",
+      "owl:inverseOf": {"@id": "bible-places:visited/traversal"}
+    }
+  ]
+}

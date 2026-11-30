@@ -1,0 +1,763 @@
+[
+  {
+    "id": "divine-folder",
+    "name": "Divine folder",
+    "type": "urn:atlas:ontology:atlas-common:Folder",
+    "instanceId": "Bible.Divine",
+    "label": "God"
+  },
+  {
+    "id": "bible-contains-divine",
+    "name": "Bible contains Divine",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Bible-Divine",
+    "source": "Bible",
+    "target": "Bible.Divine"
+  },
+  {
+    "id": "godhead",
+    "name": "Godhead",
+    "type": "urn:atlas:ontology:bible-people:Godhead",
+    "instanceId": "Bible.Divine.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of the Godhead view via Connect (bible-pg/Godhead).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Godhead"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.divine_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "DivineId",
+        "data": "[p.divine_id]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "BeingSummary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:DivineId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DivineId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingSummary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingSummary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "godhead-contained",
+    "name": "Divine folder contains Godhead",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Divine-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Godhead"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.divine_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Divine",
+    "target": "Bible.Divine.[Id]"
+  },
+  {
+    "id": "divine-persons",
+    "name": "DivinePersons",
+    "type": "urn:atlas:ontology:bible-people:DivinePerson",
+    "instanceId": "Bible.Divine.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of the DivinePerson view via Connect (bible-pg/DivinePersons).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/DivinePersons"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.divine_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "DivineId",
+        "data": "[p.divine_id]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "BeingSummary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:DivineId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DivineId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingSummary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingSummary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "divine-persons-contained",
+    "name": "Divine folder contains DivinePersons",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Divine-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/DivinePersons"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.divine_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Divine",
+    "target": "Bible.Divine.[Id]"
+  },
+  {
+    "id": "manifestations",
+    "name": "Manifestations",
+    "type": "urn:atlas:ontology:bible-people:Manifestation",
+    "instanceId": "Bible.Divine.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of the Manifestation view via Connect (bible-pg/Manifestations).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Manifestations"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.manifestation_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "DivineId",
+        "data": "[p.manifestation_id]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "BeingSummary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "ManifestationKind",
+        "data": "[p.manifestation_kind]",
+        "wrap": false
+      },
+      {
+        "name": "Passages",
+        "data": "[p.passages]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:DivineId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DivineId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BeingSummary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BeingSummary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:ManifestationKind": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ManifestationKind]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Passages": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Passages]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "manifestations-contained",
+    "name": "Divine folder contains Manifestations",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Divine-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Manifestations"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.manifestation_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Divine",
+    "target": "Bible.Divine.[Id]"
+  },
+  {
+    "id": "drel-personOf",
+    "name": "Divine personOf",
+    "type": "urn:atlas:ontology:bible-people:personOf",
+    "instanceId": "personOf-d[Rid]",
+    "description": "One edge per bible.divine_relationship row of type PersonOf via Connect (bible-pg/DivineRelationships/PersonOf).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/DivineRelationships/PersonOf"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "drel-manifestationOf",
+    "name": "Divine manifestationOf",
+    "type": "urn:atlas:ontology:bible-people:manifestationOf",
+    "instanceId": "manifestationOf-d[Rid]",
+    "description": "One edge per bible.divine_relationship row of type ManifestationOf via Connect (bible-pg/DivineRelationships/ManifestationOf).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/DivineRelationships/ManifestationOf"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "drel-identifiedWith",
+    "name": "Divine identifiedWith",
+    "type": "urn:atlas:ontology:bible-people:identifiedWith",
+    "instanceId": "identifiedWith-d[Rid]",
+    "description": "One edge per bible.divine_relationship row of type IdentifiedWith via Connect (bible-pg/DivineRelationships/IdentifiedWith).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/DivineRelationships/IdentifiedWith"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Interp",
+        "data": "[r.interpretation]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Interpretation": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Interp]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "drel-appearedTo",
+    "name": "Divine appearedTo",
+    "type": "urn:atlas:ontology:bible-people:appearedTo",
+    "instanceId": "appearedTo-d[Rid]",
+    "description": "One edge per bible.divine_relationship row of type AppearedTo via Connect (bible-pg/DivineRelationships/AppearedTo).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/DivineRelationships/AppearedTo"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "drel-announcedTo",
+    "name": "Divine announcedTo",
+    "type": "urn:atlas:ontology:bible-people:announcedTo",
+    "instanceId": "announcedTo-d[Rid]",
+    "description": "One edge per bible.divine_relationship row of type AnnouncedTo via Connect (bible-pg/DivineRelationships/AnnouncedTo).",
+    "sources": {
+      "r": {
+        "bindingPath": "bible-pg/DivineRelationships/AnnouncedTo"
+      }
+    },
+    "map": [
+      {
+        "name": "Rid",
+        "data": "[r.relationship_id]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_uri]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_uri]",
+        "wrap": false
+      },
+      {
+        "name": "Ref",
+        "data": "[r.scripture_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[r.source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:ScriptureReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ref]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RelationshipSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ]
+    },
+    "source": "[From]",
+    "target": "[To]"
+  }
+]

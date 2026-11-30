@@ -1,0 +1,735 @@
+[
+  {
+    "id": "authors",
+    "name": "Authors",
+    "type": "urn:atlas:ontology:bible-sources:Author",
+    "instanceId": "Bible.Author.[A]",
+    "label": "[Dn]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Authors"
+      }
+    },
+    "map": [
+      {
+        "name": "A",
+        "data": "[p.author_id]",
+        "wrap": false
+      },
+      {
+        "name": "Dn",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "Aka",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "Hon",
+        "data": "[p.honorifics]",
+        "wrap": false
+      },
+      {
+        "name": "Kind",
+        "data": "[p.author_kind]",
+        "wrap": false
+      },
+      {
+        "name": "Yb",
+        "data": "[p.year_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "Yd",
+        "data": "[p.year_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "Tr",
+        "data": "[p.tradition]",
+        "wrap": false
+      },
+      {
+        "name": "Den",
+        "data": "[p.denomination]",
+        "wrap": false
+      },
+      {
+        "name": "Voc",
+        "data": "[p.vocation]",
+        "wrap": false
+      },
+      {
+        "name": "Aff",
+        "data": "[p.affiliations]",
+        "wrap": false
+      },
+      {
+        "name": "Nat",
+        "data": "[p.nationality]",
+        "wrap": false
+      },
+      {
+        "name": "Sum",
+        "data": "[p.summary_of_life]",
+        "wrap": false
+      },
+      {
+        "name": "Src",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "Wd",
+        "data": "[p.wikidata_id]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-sources:AuthorId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[A]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Dn]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Aka]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:Honorifics": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Hon]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:AuthorKind": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Kind]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Yb]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Yd]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:Tradition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Tr]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:Denomination": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Den]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:Vocation": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Voc]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Affiliations": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Aff]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:Nationality": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Nat]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummaryOfLife": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sum]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Src]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:WikidataId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Wd]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "works",
+    "name": "Works",
+    "type": "urn:atlas:ontology:bible-sources:Work",
+    "instanceId": "Bible.Work.[W]",
+    "label": "[Dn]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Works"
+      }
+    },
+    "map": [
+      {
+        "name": "W",
+        "data": "[p.work_id]",
+        "wrap": false
+      },
+      {
+        "name": "Dn",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "Aka",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "Wt",
+        "data": "[p.work_type]",
+        "wrap": false
+      },
+      {
+        "name": "Dl",
+        "data": "[p.date_label]",
+        "wrap": false
+      },
+      {
+        "name": "Y",
+        "data": "[p.year]",
+        "wrap": false
+      },
+      {
+        "name": "Occ",
+        "data": "[p.occasion]",
+        "wrap": false
+      },
+      {
+        "name": "Lang",
+        "data": "[p.language]",
+        "wrap": false
+      },
+      {
+        "name": "Sum",
+        "data": "[p.work_summary]",
+        "wrap": false
+      },
+      {
+        "name": "Wd",
+        "data": "[p.wikidata_id]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-sources:WorkId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[W]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Dn]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Aka]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:WorkType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Wt]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:DateLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Dl]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:Year": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Y]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:Occasion": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Occ]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Language": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Lang]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:WorkSummary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sum]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:WikidataId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Wd]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "work-part-of",
+    "name": "Work part of Work",
+    "type": "urn:atlas:ontology:bible-sources:partOf",
+    "instanceId": "partOf-[W]-[Pw]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/WorkParts"
+      }
+    },
+    "map": [
+      {
+        "name": "W",
+        "data": "[p.work_id]",
+        "wrap": false
+      },
+      {
+        "name": "Pw",
+        "data": "[p.parent_work_id]",
+        "wrap": false
+      },
+      {
+        "name": "Pl",
+        "data": "[p.part_label]",
+        "wrap": false
+      },
+      {
+        "name": "Po",
+        "data": "[p.part_order]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-sources:PartLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Pl]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:PartOrder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Po]"
+        }
+      ]
+    },
+    "source": "Bible.Work.[W]",
+    "target": "Bible.Work.[Pw]"
+  },
+  {
+    "id": "work-credited-to",
+    "name": "Work credited to Author",
+    "type": "urn:atlas:ontology:bible-sources:creditedTo",
+    "instanceId": "creditedTo-[W]-[A]-[R]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/WorkCredits"
+      }
+    },
+    "map": [
+      {
+        "name": "W",
+        "data": "[p.work_id]",
+        "wrap": false
+      },
+      {
+        "name": "A",
+        "data": "[p.author_id]",
+        "wrap": false
+      },
+      {
+        "name": "R",
+        "data": "[p.contribution_role]",
+        "wrap": false
+      },
+      {
+        "name": "O",
+        "data": "[p.credit_order]",
+        "wrap": false
+      },
+      {
+        "name": "Ca",
+        "data": "[p.credited_as]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-sources:ContributionRole": [
+        {
+          "type": "StaticStrategy",
+          "value": "[R]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:CreditOrder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[O]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:CreditedAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ca]"
+        }
+      ]
+    },
+    "source": "Bible.Work.[W]",
+    "target": "Bible.Author.[A]"
+  },
+  {
+    "id": "work-expounds-book",
+    "name": "Work expounds Book",
+    "type": "urn:atlas:ontology:bible-sources:expounds",
+    "instanceId": "expounds-[W]-[B]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/WorkPassages/Book"
+      }
+    },
+    "map": [
+      {
+        "name": "W",
+        "data": "[p.work_id]",
+        "wrap": false
+      },
+      {
+        "name": "B",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "Pl",
+        "data": "[p.passage_label]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-sources:PassageLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Pl]"
+        }
+      ]
+    },
+    "source": "Bible.Work.[W]",
+    "target": "Bible.Book.[B]"
+  },
+  {
+    "id": "work-expounds-chapter",
+    "name": "Work expounds Chapter",
+    "type": "urn:atlas:ontology:bible-sources:expounds",
+    "instanceId": "expounds-[W]-[B]-[C]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/WorkPassages/Chapter"
+      }
+    },
+    "map": [
+      {
+        "name": "W",
+        "data": "[p.work_id]",
+        "wrap": false
+      },
+      {
+        "name": "B",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "C",
+        "data": "[p.chapter_number]",
+        "wrap": false
+      },
+      {
+        "name": "Pl",
+        "data": "[p.passage_label]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-sources:PassageLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Pl]"
+        }
+      ]
+    },
+    "source": "Bible.Work.[W]",
+    "target": "Bible.Book.[B].[C]"
+  },
+  {
+    "id": "work-expounds-verse",
+    "name": "Work expounds Verse",
+    "type": "urn:atlas:ontology:bible-sources:expounds",
+    "instanceId": "expounds-[W]-[B]-[C]-[V]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/WorkPassages/Verse"
+      }
+    },
+    "map": [
+      {
+        "name": "W",
+        "data": "[p.work_id]",
+        "wrap": false
+      },
+      {
+        "name": "B",
+        "data": "[p.book_id]",
+        "wrap": false
+      },
+      {
+        "name": "C",
+        "data": "[p.chapter_number]",
+        "wrap": false
+      },
+      {
+        "name": "V",
+        "data": "[p.verse_number]",
+        "wrap": false
+      },
+      {
+        "name": "Pl",
+        "data": "[p.passage_label]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-sources:PassageLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Pl]"
+        }
+      ]
+    },
+    "source": "Bible.Work.[W]",
+    "target": "Bible.Book.[B].[C].[V]"
+  },
+  {
+    "id": "document-embodies-work",
+    "name": "Document embodies Work",
+    "type": "urn:atlas:ontology:bible-sources:embodies",
+    "instanceId": "embodies-[D]-[W]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/DocumentWorks"
+      }
+    },
+    "map": [
+      {
+        "name": "D",
+        "data": "[p.document_id]",
+        "wrap": false
+      },
+      {
+        "name": "W",
+        "data": "[p.work_id]",
+        "wrap": false
+      },
+      {
+        "name": "Por",
+        "data": "[p.portion]",
+        "wrap": false
+      },
+      {
+        "name": "Loc",
+        "data": "[p.locator]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-sources:Portion": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Por]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:Locator": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Loc]"
+        }
+      ]
+    },
+    "source": "Doc.[D]",
+    "target": "Bible.Work.[W]"
+  },
+  {
+    "id": "document-credited-to",
+    "name": "Document credited to Author",
+    "type": "urn:atlas:ontology:bible-sources:creditedTo",
+    "instanceId": "creditedTo-doc-[D]-[A]-[R]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/DocumentCredits"
+      }
+    },
+    "map": [
+      {
+        "name": "D",
+        "data": "[p.document_id]",
+        "wrap": false
+      },
+      {
+        "name": "A",
+        "data": "[p.author_id]",
+        "wrap": false
+      },
+      {
+        "name": "R",
+        "data": "[p.contribution_role]",
+        "wrap": false
+      },
+      {
+        "name": "O",
+        "data": "[p.credit_order]",
+        "wrap": false
+      },
+      {
+        "name": "Ca",
+        "data": "[p.credited_as]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-sources:ContributionRole": [
+        {
+          "type": "StaticStrategy",
+          "value": "[R]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:CreditOrder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[O]"
+        }
+      ],
+      "urn:atlas:ontology:bible-sources:CreditedAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Ca]"
+        }
+      ]
+    },
+    "source": "Doc.[D]",
+    "target": "Bible.Author.[A]"
+  },
+  {
+    "id": "sources-folder",
+    "name": "Sources folder",
+    "type": "urn:atlas:ontology:atlas-common:Folder",
+    "instanceId": "Sources",
+    "label": "Sources"
+  },
+  {
+    "id": "authors-folder",
+    "name": "Authors folder",
+    "type": "urn:atlas:ontology:atlas-common:Folder",
+    "instanceId": "Sources.Authors",
+    "label": "Authors"
+  },
+  {
+    "id": "works-folder",
+    "name": "Works folder",
+    "type": "urn:atlas:ontology:atlas-common:Folder",
+    "instanceId": "Sources.Works",
+    "label": "Works"
+  },
+  {
+    "id": "sources-contains-authors",
+    "name": "Sources contains Authors",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Sources-Authors",
+    "source": "Sources",
+    "target": "Sources.Authors"
+  },
+  {
+    "id": "sources-contains-works",
+    "name": "Sources contains Works",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Sources-Works",
+    "source": "Sources",
+    "target": "Sources.Works"
+  },
+  {
+    "id": "authors-folder-contains-author",
+    "name": "Authors folder contains Author",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-author-[A]",
+    "description": "One edge per row of bible.v_atlas_author via Connect (bible-pg/Authors).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Authors"
+      }
+    },
+    "map": [
+      {
+        "name": "A",
+        "data": "[p.author_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Sources.Authors",
+    "target": "Bible.Author.[A]"
+  },
+  {
+    "id": "works-folder-contains-work",
+    "name": "Works folder contains Work",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-work-[W]",
+    "description": "One edge per row of bible.v_atlas_work via Connect (bible-pg/Works).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Works"
+      }
+    },
+    "map": [
+      {
+        "name": "W",
+        "data": "[p.work_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Sources.Works",
+    "target": "Bible.Work.[W]"
+  }
+]

@@ -1,0 +1,1941 @@
+[
+  {
+    "id": "people",
+    "name": "People",
+    "type": "urn:atlas:ontology:bible-people:Person",
+    "instanceId": "Bible.Person.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of bible.v_atlas_person via Connect (bible-pg/People).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/People"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "FirstName",
+        "data": "[p.first_name]",
+        "wrap": false
+      },
+      {
+        "name": "FamilyName",
+        "data": "[p.family_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "Gender",
+        "data": "[p.gender]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceOfBirth",
+        "data": "[p.place_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceOfDeath",
+        "data": "[p.place_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfBirth",
+        "data": "[p.year_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfDeath",
+        "data": "[p.year_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfBirthLabel",
+        "data": "[p.year_of_birth_label]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfDeathLabel",
+        "data": "[p.year_of_death_label]",
+        "wrap": false
+      },
+      {
+        "name": "MannerOfDeath",
+        "data": "[p.manner_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "Tribe",
+        "data": "[p.tribe]",
+        "wrap": false
+      },
+      {
+        "name": "Affiliations",
+        "data": "[p.affiliations]",
+        "wrap": false
+      },
+      {
+        "name": "SummaryOfLife",
+        "data": "[p.summary_of_life]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "Roles",
+        "data": "[p.roles]",
+        "wrap": false
+      },
+      {
+        "name": "NameStatus",
+        "data": "[p.name_status]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:PersonId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Id]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FamilyName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FamilyName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Name]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Gender": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Gender]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PlaceOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceOfBirth]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PlaceOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfBirth]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirthLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfBirthLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeathLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfDeathLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:MannerOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[MannerOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Tribe": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Tribe]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Affiliations": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Affiliations]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummaryOfLife": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummaryOfLife]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Roles": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Roles]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:NameStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NameStatus]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "kings",
+    "name": "Kings",
+    "type": "urn:atlas:ontology:bible-people:King",
+    "instanceId": "Bible.Person.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of bible.v_atlas_king via Connect (bible-pg/Kings).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Kings"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "FirstName",
+        "data": "[p.first_name]",
+        "wrap": false
+      },
+      {
+        "name": "FamilyName",
+        "data": "[p.family_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "Gender",
+        "data": "[p.gender]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceOfBirth",
+        "data": "[p.place_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceOfDeath",
+        "data": "[p.place_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfBirth",
+        "data": "[p.year_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfDeath",
+        "data": "[p.year_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfBirthLabel",
+        "data": "[p.year_of_birth_label]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfDeathLabel",
+        "data": "[p.year_of_death_label]",
+        "wrap": false
+      },
+      {
+        "name": "MannerOfDeath",
+        "data": "[p.manner_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "Tribe",
+        "data": "[p.tribe]",
+        "wrap": false
+      },
+      {
+        "name": "Affiliations",
+        "data": "[p.affiliations]",
+        "wrap": false
+      },
+      {
+        "name": "SummaryOfLife",
+        "data": "[p.summary_of_life]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "Roles",
+        "data": "[p.roles]",
+        "wrap": false
+      },
+      {
+        "name": "RoyalTitle",
+        "data": "[p.royal_title]",
+        "wrap": false
+      },
+      {
+        "name": "Kingdom",
+        "data": "[p.kingdom]",
+        "wrap": false
+      },
+      {
+        "name": "Dynasty",
+        "data": "[p.dynasty]",
+        "wrap": false
+      },
+      {
+        "name": "ReignStartYear",
+        "data": "[p.reign_start_year]",
+        "wrap": false
+      },
+      {
+        "name": "ReignEndYear",
+        "data": "[p.reign_end_year]",
+        "wrap": false
+      },
+      {
+        "name": "ReignStartLabel",
+        "data": "[p.reign_start_label]",
+        "wrap": false
+      },
+      {
+        "name": "ReignEndLabel",
+        "data": "[p.reign_end_label]",
+        "wrap": false
+      },
+      {
+        "name": "ReignLengthYears",
+        "data": "[p.reign_length_years]",
+        "wrap": false
+      },
+      {
+        "name": "Assessment",
+        "data": "[p.assessment]",
+        "wrap": false
+      },
+      {
+        "name": "NameStatus",
+        "data": "[p.name_status]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:PersonId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Id]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FamilyName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FamilyName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Name]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Gender": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Gender]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PlaceOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceOfBirth]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PlaceOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfBirth]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirthLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfBirthLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeathLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfDeathLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:MannerOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[MannerOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Tribe": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Tribe]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Affiliations": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Affiliations]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummaryOfLife": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummaryOfLife]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Roles": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Roles]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:RoyalTitle": [
+        {
+          "type": "StaticStrategy",
+          "value": "[RoyalTitle]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Kingdom": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Kingdom]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Dynasty": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Dynasty]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:ReignStartYear": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ReignStartYear]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:ReignEndYear": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ReignEndYear]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:ReignStartLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ReignStartLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:ReignEndLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ReignEndLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:ReignLengthYears": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ReignLengthYears]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Assessment": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Assessment]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:NameStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NameStatus]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prophets",
+    "name": "Prophets",
+    "type": "urn:atlas:ontology:bible-people:Prophet",
+    "instanceId": "Bible.Person.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of bible.v_atlas_prophet via Connect (bible-pg/Prophets).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Prophets"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "FirstName",
+        "data": "[p.first_name]",
+        "wrap": false
+      },
+      {
+        "name": "FamilyName",
+        "data": "[p.family_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "Gender",
+        "data": "[p.gender]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceOfBirth",
+        "data": "[p.place_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceOfDeath",
+        "data": "[p.place_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfBirth",
+        "data": "[p.year_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfDeath",
+        "data": "[p.year_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfBirthLabel",
+        "data": "[p.year_of_birth_label]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfDeathLabel",
+        "data": "[p.year_of_death_label]",
+        "wrap": false
+      },
+      {
+        "name": "MannerOfDeath",
+        "data": "[p.manner_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "Tribe",
+        "data": "[p.tribe]",
+        "wrap": false
+      },
+      {
+        "name": "Affiliations",
+        "data": "[p.affiliations]",
+        "wrap": false
+      },
+      {
+        "name": "SummaryOfLife",
+        "data": "[p.summary_of_life]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "Roles",
+        "data": "[p.roles]",
+        "wrap": false
+      },
+      {
+        "name": "ProphetClass",
+        "data": "[p.prophet_class]",
+        "wrap": false
+      },
+      {
+        "name": "BooksAuthored",
+        "data": "[p.books_authored]",
+        "wrap": false
+      },
+      {
+        "name": "MinistryStartYear",
+        "data": "[p.ministry_start_year]",
+        "wrap": false
+      },
+      {
+        "name": "MinistryEndYear",
+        "data": "[p.ministry_end_year]",
+        "wrap": false
+      },
+      {
+        "name": "Audience",
+        "data": "[p.audience]",
+        "wrap": false
+      },
+      {
+        "name": "IsTrueProphet",
+        "data": "[p.is_true_prophet]",
+        "wrap": false
+      },
+      {
+        "name": "NameStatus",
+        "data": "[p.name_status]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:PersonId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Id]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FamilyName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FamilyName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Name]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Gender": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Gender]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PlaceOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceOfBirth]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PlaceOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfBirth]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirthLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfBirthLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeathLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfDeathLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:MannerOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[MannerOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Tribe": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Tribe]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Affiliations": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Affiliations]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummaryOfLife": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummaryOfLife]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Roles": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Roles]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:ProphetClass": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ProphetClass]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:BooksAuthored": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BooksAuthored]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:MinistryStartYear": [
+        {
+          "type": "StaticStrategy",
+          "value": "[MinistryStartYear]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:MinistryEndYear": [
+        {
+          "type": "StaticStrategy",
+          "value": "[MinistryEndYear]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Audience": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Audience]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:IsTrueProphet": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsTrueProphet]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:NameStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NameStatus]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "priests",
+    "name": "Priests",
+    "type": "urn:atlas:ontology:bible-people:Priest",
+    "instanceId": "Bible.Person.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of bible.v_atlas_priest via Connect (bible-pg/Priests).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Priests"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "FirstName",
+        "data": "[p.first_name]",
+        "wrap": false
+      },
+      {
+        "name": "FamilyName",
+        "data": "[p.family_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "Gender",
+        "data": "[p.gender]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceOfBirth",
+        "data": "[p.place_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceOfDeath",
+        "data": "[p.place_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfBirth",
+        "data": "[p.year_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfDeath",
+        "data": "[p.year_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfBirthLabel",
+        "data": "[p.year_of_birth_label]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfDeathLabel",
+        "data": "[p.year_of_death_label]",
+        "wrap": false
+      },
+      {
+        "name": "MannerOfDeath",
+        "data": "[p.manner_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "Tribe",
+        "data": "[p.tribe]",
+        "wrap": false
+      },
+      {
+        "name": "Affiliations",
+        "data": "[p.affiliations]",
+        "wrap": false
+      },
+      {
+        "name": "SummaryOfLife",
+        "data": "[p.summary_of_life]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "Roles",
+        "data": "[p.roles]",
+        "wrap": false
+      },
+      {
+        "name": "PriestlyOrder",
+        "data": "[p.priestly_order]",
+        "wrap": false
+      },
+      {
+        "name": "IsHighPriest",
+        "data": "[p.is_high_priest]",
+        "wrap": false
+      },
+      {
+        "name": "ServedAt",
+        "data": "[p.served_at]",
+        "wrap": false
+      },
+      {
+        "name": "TenureStartYear",
+        "data": "[p.tenure_start_year]",
+        "wrap": false
+      },
+      {
+        "name": "TenureEndYear",
+        "data": "[p.tenure_end_year]",
+        "wrap": false
+      },
+      {
+        "name": "NameStatus",
+        "data": "[p.name_status]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:PersonId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Id]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FamilyName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FamilyName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Name]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Gender": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Gender]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PlaceOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceOfBirth]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PlaceOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfBirth]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirthLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfBirthLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeathLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfDeathLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:MannerOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[MannerOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Tribe": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Tribe]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Affiliations": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Affiliations]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummaryOfLife": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummaryOfLife]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Roles": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Roles]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PriestlyOrder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PriestlyOrder]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:IsHighPriest": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHighPriest]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:ServedAt": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ServedAt]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:TenureStartYear": [
+        {
+          "type": "StaticStrategy",
+          "value": "[TenureStartYear]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:TenureEndYear": [
+        {
+          "type": "StaticStrategy",
+          "value": "[TenureEndYear]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:NameStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NameStatus]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "judges",
+    "name": "Judges",
+    "type": "urn:atlas:ontology:bible-people:Judge",
+    "instanceId": "Bible.Person.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of bible.v_atlas_judge via Connect (bible-pg/Judges).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Judges"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "FirstName",
+        "data": "[p.first_name]",
+        "wrap": false
+      },
+      {
+        "name": "FamilyName",
+        "data": "[p.family_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "Gender",
+        "data": "[p.gender]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceOfBirth",
+        "data": "[p.place_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceOfDeath",
+        "data": "[p.place_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfBirth",
+        "data": "[p.year_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfDeath",
+        "data": "[p.year_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfBirthLabel",
+        "data": "[p.year_of_birth_label]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfDeathLabel",
+        "data": "[p.year_of_death_label]",
+        "wrap": false
+      },
+      {
+        "name": "MannerOfDeath",
+        "data": "[p.manner_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "Tribe",
+        "data": "[p.tribe]",
+        "wrap": false
+      },
+      {
+        "name": "Affiliations",
+        "data": "[p.affiliations]",
+        "wrap": false
+      },
+      {
+        "name": "SummaryOfLife",
+        "data": "[p.summary_of_life]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "Roles",
+        "data": "[p.roles]",
+        "wrap": false
+      },
+      {
+        "name": "JudgeOrder",
+        "data": "[p.judge_order]",
+        "wrap": false
+      },
+      {
+        "name": "TribeOfOrigin",
+        "data": "[p.tribe_of_origin]",
+        "wrap": false
+      },
+      {
+        "name": "YearsJudged",
+        "data": "[p.years_judged]",
+        "wrap": false
+      },
+      {
+        "name": "Oppressor",
+        "data": "[p.oppressor]",
+        "wrap": false
+      },
+      {
+        "name": "JudgeshipStartYear",
+        "data": "[p.judgeship_start_year]",
+        "wrap": false
+      },
+      {
+        "name": "NameStatus",
+        "data": "[p.name_status]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:PersonId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Id]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FamilyName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FamilyName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Name]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Gender": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Gender]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PlaceOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceOfBirth]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PlaceOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfBirth]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirthLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfBirthLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeathLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfDeathLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:MannerOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[MannerOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Tribe": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Tribe]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Affiliations": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Affiliations]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummaryOfLife": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummaryOfLife]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Roles": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Roles]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:JudgeOrder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[JudgeOrder]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:TribeOfOrigin": [
+        {
+          "type": "StaticStrategy",
+          "value": "[TribeOfOrigin]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearsJudged": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearsJudged]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Oppressor": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Oppressor]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:JudgeshipStartYear": [
+        {
+          "type": "StaticStrategy",
+          "value": "[JudgeshipStartYear]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:NameStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NameStatus]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "apostles",
+    "name": "Apostles",
+    "type": "urn:atlas:ontology:bible-people:Apostle",
+    "instanceId": "Bible.Person.[Id]",
+    "label": "[Name]",
+    "description": "One instance per row of bible.v_atlas_apostle via Connect (bible-pg/Apostles).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Apostles"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "FirstName",
+        "data": "[p.first_name]",
+        "wrap": false
+      },
+      {
+        "name": "FamilyName",
+        "data": "[p.family_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "Gender",
+        "data": "[p.gender]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceOfBirth",
+        "data": "[p.place_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceOfDeath",
+        "data": "[p.place_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfBirth",
+        "data": "[p.year_of_birth]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfDeath",
+        "data": "[p.year_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfBirthLabel",
+        "data": "[p.year_of_birth_label]",
+        "wrap": false
+      },
+      {
+        "name": "YearOfDeathLabel",
+        "data": "[p.year_of_death_label]",
+        "wrap": false
+      },
+      {
+        "name": "MannerOfDeath",
+        "data": "[p.manner_of_death]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "AppearsInBothTestaments",
+        "data": "[p.appears_in_both_testaments]",
+        "wrap": false
+      },
+      {
+        "name": "Tribe",
+        "data": "[p.tribe]",
+        "wrap": false
+      },
+      {
+        "name": "Affiliations",
+        "data": "[p.affiliations]",
+        "wrap": false
+      },
+      {
+        "name": "SummaryOfLife",
+        "data": "[p.summary_of_life]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "Roles",
+        "data": "[p.roles]",
+        "wrap": false
+      },
+      {
+        "name": "ApostleGroup",
+        "data": "[p.apostle_group]",
+        "wrap": false
+      },
+      {
+        "name": "PriorOccupation",
+        "data": "[p.prior_occupation]",
+        "wrap": false
+      },
+      {
+        "name": "CallingReference",
+        "data": "[p.calling_reference]",
+        "wrap": false
+      },
+      {
+        "name": "DeathTradition",
+        "data": "[p.death_tradition]",
+        "wrap": false
+      },
+      {
+        "name": "NameStatus",
+        "data": "[p.name_status]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-people:PersonId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Id]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FamilyName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FamilyName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Name]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Gender": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Gender]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PlaceOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceOfBirth]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PlaceOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirth": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfBirth]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfBirthLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfBirthLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:YearOfDeathLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[YearOfDeathLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:MannerOfDeath": [
+        {
+          "type": "StaticStrategy",
+          "value": "[MannerOfDeath]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AppearsInBothTestaments": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AppearsInBothTestaments]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Tribe": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Tribe]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Affiliations": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Affiliations]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummaryOfLife": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummaryOfLife]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Roles": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Roles]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:ApostleGroup": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ApostleGroup]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:PriorOccupation": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PriorOccupation]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:CallingReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[CallingReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DeathTradition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DeathTradition]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:NameStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[NameStatus]"
+        }
+      ]
+    }
+  }
+]

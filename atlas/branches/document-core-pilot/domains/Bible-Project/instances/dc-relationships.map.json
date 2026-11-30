@@ -1,0 +1,746 @@
+[
+  {
+    "id": "dc-rel-contains",
+    "name": "document-core contains",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/contains/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/contains/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-next",
+    "name": "document-core next",
+    "type": "urn:atlas:ontology:document-core:next",
+    "instanceId": "next-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/next/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/next/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-anchoredat",
+    "name": "document-core anchoredAt",
+    "type": "urn:atlas:ontology:document-core:anchoredAt",
+    "instanceId": "anchoredAt-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/anchoredAt/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/anchoredAt/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-hasspan",
+    "name": "document-core hasSpan",
+    "type": "urn:atlas:ontology:document-core:hasSpan",
+    "instanceId": "hasSpan-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/hasSpan/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/hasSpan/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-linksto",
+    "name": "document-core linksTo",
+    "type": "urn:atlas:ontology:document-core:linksTo",
+    "instanceId": "linksTo-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/linksTo/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/linksTo/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-refersto",
+    "name": "document-core refersTo",
+    "type": "urn:atlas:ontology:document-core:refersTo",
+    "instanceId": "refersTo-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/refersTo/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/refersTo/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-cites",
+    "name": "document-core cites",
+    "type": "urn:atlas:ontology:document-core:cites",
+    "instanceId": "cites-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/cites/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/cites/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-usesterm",
+    "name": "document-core usesTerm",
+    "type": "urn:atlas:ontology:document-core:usesTerm",
+    "instanceId": "usesTerm-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/usesTerm/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/usesTerm/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-mentions",
+    "name": "document-core mentions",
+    "type": "urn:atlas:ontology:document-core:mentions",
+    "instanceId": "mentions-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/mentions/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/mentions/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-annotates",
+    "name": "document-core annotates",
+    "type": "urn:atlas:ontology:document-core:annotates",
+    "instanceId": "annotates-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/annotates/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/annotates/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-shows",
+    "name": "document-core shows",
+    "type": "urn:atlas:ontology:document-core:shows",
+    "instanceId": "shows-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/shows/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/shows/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-visualizes",
+    "name": "document-core visualizes",
+    "type": "urn:atlas:ontology:document-core:visualizes",
+    "instanceId": "visualizes-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/visualizes/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/visualizes/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-dependson",
+    "name": "document-core dependsOn",
+    "type": "urn:atlas:ontology:document-core:dependsOn",
+    "instanceId": "dependsOn-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/dependsOn/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/dependsOn/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-spokenby",
+    "name": "document-core spokenBy",
+    "type": "urn:atlas:ontology:document-core:spokenBy",
+    "instanceId": "spokenBy-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/spokenBy/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/spokenBy/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-signedby",
+    "name": "document-core signedBy",
+    "type": "urn:atlas:ontology:document-core:signedBy",
+    "instanceId": "signedBy-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/signedBy/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/signedBy/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-hasattachment",
+    "name": "document-core hasAttachment",
+    "type": "urn:atlas:ontology:document-core:hasAttachment",
+    "instanceId": "hasAttachment-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/hasAttachment/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/hasAttachment/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-derivedfrom",
+    "name": "document-core derivedFrom",
+    "type": "urn:atlas:ontology:document-core:derivedFrom",
+    "instanceId": "derivedFrom-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/derivedFrom/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/derivedFrom/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-hasrevision",
+    "name": "document-core hasRevision",
+    "type": "urn:atlas:ontology:document-core:hasRevision",
+    "instanceId": "hasRevision-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/hasRevision/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/hasRevision/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-supersedes",
+    "name": "document-core supersedes",
+    "type": "urn:atlas:ontology:document-core:supersedes",
+    "instanceId": "supersedes-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/supersedes/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/supersedes/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-amends",
+    "name": "document-core amends",
+    "type": "urn:atlas:ontology:document-core:amends",
+    "instanceId": "amends-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/amends/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/amends/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-obsoletes",
+    "name": "document-core obsoletes",
+    "type": "urn:atlas:ontology:document-core:obsoletes",
+    "instanceId": "obsoletes-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/obsoletes/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/obsoletes/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-incorporates",
+    "name": "document-core incorporates",
+    "type": "urn:atlas:ontology:document-core:incorporates",
+    "instanceId": "incorporates-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/incorporates/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/incorporates/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-instanceof",
+    "name": "document-core instanceOf",
+    "type": "urn:atlas:ontology:document-core:instanceOf",
+    "instanceId": "instanceOf-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/instanceOf/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/instanceOf/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  },
+  {
+    "id": "dc-rel-catalogs",
+    "name": "document-core catalogs",
+    "type": "urn:atlas:ontology:document-core:catalogs",
+    "instanceId": "catalogs-[Key]",
+    "description": "Rowset from Connect topic DocCore/rel/catalogs/[Doc].",
+    "sources": {
+      "r": {
+        "bindingPath": "doc-pg/DocCore/rel/catalogs/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Key",
+        "data": "[r.rel_key]",
+        "wrap": false
+      },
+      {
+        "name": "From",
+        "data": "[r.from_iid]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[r.to_iid]",
+        "wrap": false
+      }
+    ],
+    "source": "[From]",
+    "target": "[To]"
+  }
+]
