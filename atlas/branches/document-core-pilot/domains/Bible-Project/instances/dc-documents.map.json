@@ -1,0 +1,605 @@
+[
+  {
+    "id": "dc-document",
+    "name": "document-core Document",
+    "type": "urn:atlas:ontology:document-core:Document",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Document/[Doc]; one instance per row of doc.v_atlas_document.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Document/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "DocumentId",
+        "data": "[p.document_id]",
+        "wrap": false
+      },
+      {
+        "name": "Title",
+        "data": "[p.title]",
+        "wrap": false
+      },
+      {
+        "name": "Subtitle",
+        "data": "[p.subtitle]",
+        "wrap": false
+      },
+      {
+        "name": "DocumentType",
+        "data": "[p.document_type]",
+        "wrap": false
+      },
+      {
+        "name": "Profile",
+        "data": "[p.profile]",
+        "wrap": false
+      },
+      {
+        "name": "Creator",
+        "data": "[p.creator]",
+        "wrap": false
+      },
+      {
+        "name": "Publisher",
+        "data": "[p.publisher]",
+        "wrap": false
+      },
+      {
+        "name": "Created",
+        "data": "[p.created]",
+        "wrap": false
+      },
+      {
+        "name": "Modified",
+        "data": "[p.modified]",
+        "wrap": false
+      },
+      {
+        "name": "Language",
+        "data": "[p.language]",
+        "wrap": false
+      },
+      {
+        "name": "SourceUrl",
+        "data": "[p.source_url]",
+        "wrap": false
+      },
+      {
+        "name": "SourceFormat",
+        "data": "[p.source_format]",
+        "wrap": false
+      },
+      {
+        "name": "License",
+        "data": "[p.license]",
+        "wrap": false
+      },
+      {
+        "name": "Status",
+        "data": "[p.status]",
+        "wrap": false
+      },
+      {
+        "name": "DocumentNumber",
+        "data": "[p.document_number]",
+        "wrap": false
+      },
+      {
+        "name": "RevisionLabel",
+        "data": "[p.revision_label]",
+        "wrap": false
+      },
+      {
+        "name": "EffectiveDate",
+        "data": "[p.effective_date]",
+        "wrap": false
+      },
+      {
+        "name": "ReviewDate",
+        "data": "[p.review_date]",
+        "wrap": false
+      },
+      {
+        "name": "IsTemplate",
+        "data": "[p.is_template]",
+        "wrap": false
+      },
+      {
+        "name": "Watermark",
+        "data": "[p.watermark]",
+        "wrap": false
+      },
+      {
+        "name": "PageCount",
+        "data": "[p.page_count]",
+        "wrap": false
+      },
+      {
+        "name": "BlockCount",
+        "data": "[p.block_count]",
+        "wrap": false
+      },
+      {
+        "name": "ContentHash",
+        "data": "[p.content_hash]",
+        "wrap": false
+      },
+      {
+        "name": "IngestedAt",
+        "data": "[p.ingested_at]",
+        "wrap": false
+      },
+      {
+        "name": "PipelineVersion",
+        "data": "[p.pipeline_version]",
+        "wrap": false
+      },
+      {
+        "name": "Card",
+        "data": "[p.card]",
+        "wrap": false
+      },
+      {
+        "name": "Outline",
+        "data": "[p.outline]",
+        "wrap": false
+      },
+      {
+        "name": "Inventory",
+        "data": "[p.inventory]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:DocumentId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DocumentId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Title": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Title]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Subtitle": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Subtitle]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DocumentType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DocumentType]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Profile": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Profile]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Creator": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Creator]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Publisher": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Publisher]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Created": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Created]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Modified": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Modified]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Language": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Language]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:SourceUrl": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SourceUrl]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:SourceFormat": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SourceFormat]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:License": [
+        {
+          "type": "StaticStrategy",
+          "value": "[License]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Status": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Status]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DocumentNumber": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DocumentNumber]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:RevisionLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[RevisionLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:EffectiveDate": [
+        {
+          "type": "StaticStrategy",
+          "value": "[EffectiveDate]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:ReviewDate": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ReviewDate]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsTemplate": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsTemplate]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Watermark": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Watermark]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageCount]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:BlockCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockCount]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:ContentHash": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ContentHash]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IngestedAt": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IngestedAt]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PipelineVersion": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PipelineVersion]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Card": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Card]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Outline": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Outline]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Inventory": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Inventory]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-resource",
+    "name": "document-core Resource",
+    "type": "urn:atlas:ontology:document-core:Resource",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Resource/[Doc]; one instance per row of doc.v_atlas_resource.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Resource/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "Title",
+        "data": "[p.title]",
+        "wrap": false
+      },
+      {
+        "name": "ResourceId",
+        "data": "[p.resource_id]",
+        "wrap": false
+      },
+      {
+        "name": "Url",
+        "data": "[p.url]",
+        "wrap": false
+      },
+      {
+        "name": "MediaType",
+        "data": "[p.media_type]",
+        "wrap": false
+      },
+      {
+        "name": "LastChecked",
+        "data": "[p.last_checked]",
+        "wrap": false
+      },
+      {
+        "name": "HttpStatus",
+        "data": "[p.http_status]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:Title": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Title]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:ResourceId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ResourceId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Url": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Url]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:MediaType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[MediaType]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:LastChecked": [
+        {
+          "type": "StaticStrategy",
+          "value": "[LastChecked]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:HttpStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[HttpStatus]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-revision",
+    "name": "document-core Revision",
+    "type": "urn:atlas:ontology:document-core:Revision",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Revision/[Doc]; one instance per row of doc.v_atlas_revision.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Revision/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "Status",
+        "data": "[p.status]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Author",
+        "data": "[p.author]",
+        "wrap": false
+      },
+      {
+        "name": "RevisionId",
+        "data": "[p.revision_id]",
+        "wrap": false
+      },
+      {
+        "name": "Version",
+        "data": "[p.version]",
+        "wrap": false
+      },
+      {
+        "name": "RevisionDate",
+        "data": "[p.revision_date]",
+        "wrap": false
+      },
+      {
+        "name": "Approver",
+        "data": "[p.approver]",
+        "wrap": false
+      },
+      {
+        "name": "Summary",
+        "data": "[p.summary]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:Status": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Status]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Author": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Author]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:RevisionId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[RevisionId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Version": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Version]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:RevisionDate": [
+        {
+          "type": "StaticStrategy",
+          "value": "[RevisionDate]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Approver": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Approver]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Summary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Summary]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-catalog",
+    "name": "document-core Catalog",
+    "type": "urn:atlas:ontology:document-core:Catalog",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Catalog/[Doc]; one instance per row of doc.v_atlas_catalog.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Catalog/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "Title",
+        "data": "[p.title]",
+        "wrap": false
+      },
+      {
+        "name": "CatalogId",
+        "data": "[p.catalog_id]",
+        "wrap": false
+      },
+      {
+        "name": "Listing",
+        "data": "[p.listing]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:Title": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Title]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:CatalogId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[CatalogId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Listing": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Listing]"
+        }
+      ]
+    }
+  }
+]

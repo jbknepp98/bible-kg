@@ -1,0 +1,3186 @@
+{
+  "@context": [
+    "atlas-core.jsonld",
+    {
+      "bible-people": "urn:atlas:ontology:bible-people:"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "urn:atlas:ontology:bible-people",
+      "@type": "owl:Ontology",
+      "rdfs:label": "bible-people Library"
+    },
+    {
+      "@id": "bible-people:Affiliations",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Affiliations",
+      "rdfs:comment": "Groups the person belongs to (e.g. Apostles, Pharisees, Genealogy of Jesus).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Affliction",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Affliction",
+      "rdfs:comment": "What the demon did to the person it possessed, with its reference.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:AlsoKnownAs",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Also Known As",
+      "rdfs:comment": "Alternate names and spellings, semicolon-separated.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Angel",
+      "@type": "owl:Class",
+      "rdfs:label": "Angel",
+      "rdfs:comment": "A messenger of God: angels, the archangel Michael and the seraph of Isaiah 6 (rank is a property).",
+      "rdfs:subClassOf": [
+        {"@id": "bible-people:SpiritualBeing"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Rank"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Mission"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AppearedAs"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:Apostle",
+      "@type": "owl:Class",
+      "rdfs:label": "Apostle",
+      "rdfs:comment": "A Person sent as an apostle of Jesus: the Twelve, Matthias, Paul and others called apostles.",
+      "rdfs:subClassOf": [
+        {"@id": "bible-people:Person"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ApostleGroup"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:PriorOccupation"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:CallingReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DeathTradition"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:ApostleGroup",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Apostle Group",
+      "rdfs:comment": "The Twelve, Replacement for Judas, Apostle to the Gentiles, Other Apostle.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:AppearedAs",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Appeared As",
+      "rdfs:comment": "The form in which the text says the angel appeared, with its reference.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:AppearsInBothTestaments",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Appears In Both Testaments",
+      "rdfs:comment": "True when the person is mentioned in both testaments.",
+      "rdfs:range": {"@id": "xsd:boolean"}
+    },
+    {
+      "@id": "bible-people:Assessment",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Assessment",
+      "rdfs:comment": "Biblical verdict on the reign: Good, Evil, Mixed, Righteous, Favorable or Not Assessed.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Audience",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Audience",
+      "rdfs:comment": "Primary audience of the ministry.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:BeingId",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Being Id",
+      "rdfs:comment": "Stable identifier of a spiritual being (e.g. satan_2476, legion_9120).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:BeingKind",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Being Kind",
+      "rdfs:comment": "Archangel, Angel, Seraph, Adversary, Demon, Spirit or Deity (a pagan god named in scripture).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:BeingSummary",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Summary",
+      "rdfs:comment": "Short account of the being's role in scripture.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:BooksAuthored",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Books Authored",
+      "rdfs:comment": "Biblical books attributed to the prophet.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:CallingReference",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Calling Reference",
+      "rdfs:comment": "Scripture reference for the call.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:CultCenter",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Cult Center",
+      "rdfs:comment": "Where the god was worshipped, from the cited text.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Culture",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Culture",
+      "rdfs:comment": "People or pantheon the false god belonged to.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:DeathTradition",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Death Tradition",
+      "rdfs:comment": "Biblical or traditional account of the apostle's death.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Demon",
+      "@type": "owl:Class",
+      "rdfs:label": "Demon",
+      "rdfs:comment": "An unclean or evil spirit that possessed or afflicted a person.",
+      "rdfs:subClassOf": [
+        {"@id": "bible-people:SpiritualBeing"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Affliction"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:HostCount"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:DisplayName",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Display Name",
+      "rdfs:comment": "Unique human-readable name that disambiguates people who share a first name.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:DivineId",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Divine Id",
+      "rdfs:comment": "Stable identifier of God, a divine person or a manifestation (e.g. god_1324, god_the_son, risen_christ).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:DivinePerson",
+      "@type": "owl:Class",
+      "rdfs:label": "Divine Person",
+      "rdfs:comment": "One of the three persons of the one God: the Father, the Son, the Holy Spirit. Jesus' earthly life is on the Person 'Jesus of Nazareth', linked through the Incarnation manifestation.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DivineId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DisplayName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AlsoKnownAs"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Testament"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AppearsInBothTestaments"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:BeingSummary"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:SummarySource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:FirstReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:VerseCount"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:Domain",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Domain",
+      "rdfs:comment": "What the god was believed to govern; the usual scholarly identification, empty where too uncertain.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Dynasty",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Dynasty",
+      "rdfs:comment": "Royal house or dynasty.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:FalseGod",
+      "@type": "owl:Class",
+      "rdfs:label": "False God",
+      "rdfs:comment": "A pagan god or idol named in scripture. Modelled as a spiritual being because scripture treats such gods as idols or demons (1 Corinthians 10:20), not as divinities.",
+      "rdfs:subClassOf": [
+        {"@id": "bible-people:SpiritualBeing"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Culture"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Domain"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:CultCenter"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Practices"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:FamilyName",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Family Name",
+      "rdfs:comment": "Family name, surname, epithet or alternate name where one is attested (e.g. Iscariot, Magdalene).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:FirstName",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "First Name",
+      "rdfs:comment": "Given name as it appears in Scripture.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:FirstReference",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "First Reference",
+      "rdfs:comment": "First scripture reference naming the person.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Gender",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Gender",
+      "rdfs:comment": "Male or Female.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Godhead",
+      "@type": "owl:Class",
+      "rdfs:label": "Godhead",
+      "rdfs:comment": "The one God (Nicene, Trinitarian framework). Verse mentions of God, the LORD, JEHOVAH, the Almighty or the Father that the text does not assign to one person attach here. Not a Person or SpiritualBeing.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DivineId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DisplayName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AlsoKnownAs"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Testament"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AppearsInBothTestaments"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:BeingSummary"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:SummarySource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:FirstReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:VerseCount"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:HostCount",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Host Count",
+      "rdfs:comment": "One, or Many (Legion).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Interpretation",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Interpretation",
+      "rdfs:comment": "On identifiedWith edges: 'Explicit in text' or 'Traditional, debated' (a Christophany reading the text does not state outright).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:IsHighPriest",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Is High Priest",
+      "rdfs:comment": "True if the person held the high priesthood.",
+      "rdfs:range": {"@id": "xsd:boolean"}
+    },
+    {
+      "@id": "bible-people:IsTrueProphet",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Is True Prophet",
+      "rdfs:comment": "False for prophets Scripture identifies as false.",
+      "rdfs:range": {"@id": "xsd:boolean"}
+    },
+    {
+      "@id": "bible-people:Judge",
+      "@type": "owl:Class",
+      "rdfs:label": "Judge",
+      "rdfs:comment": "A Person who judged or delivered Israel between the conquest and the monarchy.",
+      "rdfs:subClassOf": [
+        {"@id": "bible-people:Person"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:JudgeOrder"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:TribeOfOrigin"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:YearsJudged"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Oppressor"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:JudgeshipStartYear"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:JudgeOrder",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Judge Order",
+      "rdfs:comment": "Order among the judges of Israel.",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-people:JudgeshipStartYear",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Judgeship Start Year",
+      "rdfs:comment": "Approximate start of judgeship; negative = BC.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:King",
+      "@type": "owl:Class",
+      "rdfs:label": "King",
+      "rdfs:comment": "A Person who ruled as king, queen, pharaoh, emperor, tetrarch or other sovereign.",
+      "rdfs:subClassOf": [
+        {"@id": "bible-people:Person"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RoyalTitle"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Kingdom"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Dynasty"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ReignStartYear"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ReignEndYear"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ReignStartLabel"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ReignEndLabel"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ReignLengthYears"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Assessment"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:Kingdom",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Kingdom",
+      "rdfs:comment": "Realm ruled (e.g. Judah, Israel, Babylon).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Manifestation",
+      "@type": "owl:Class",
+      "rdfs:label": "Manifestation",
+      "rdfs:comment": "A distinct way a divine person (or God, where the text does not distinguish) appears in scripture: pre-existence, a pre-incarnate appearance, the incarnation, a resurrection appearance, exaltation, a voice, a visible sign or a vision.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DivineId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DisplayName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AlsoKnownAs"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ManifestationKind"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Testament"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AppearsInBothTestaments"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:BeingSummary"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:SummarySource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:FirstReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Passages"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:VerseCount"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:ManifestationKind",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Manifestation Kind",
+      "rdfs:comment": "Pre-existence, Pre-incarnate appearance, Incarnation, Resurrection appearance, Exaltation, Voice, Visible sign or Vision.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:MannerOfDeath",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Manner Of Death",
+      "rdfs:comment": "How the person died, where recorded.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:MinistryEndYear",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Ministry End Year",
+      "rdfs:comment": "Approximate end of ministry; negative = BC.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:MinistryStartYear",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Ministry Start Year",
+      "rdfs:comment": "Approximate start of ministry; negative = BC.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Mission",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Mission",
+      "rdfs:comment": "What the angel was sent to do: Messenger, Deliverer, Destroyer, Warrior, Minister, Revealer, Guide or Contender.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:NameStatus",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Name Status",
+      "rdfs:comment": "Named = the person has a personal name in scripture; Descriptive = never named, known only by a description (e.g. Gerasene demoniac, Wife of Lot).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Oppressor",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Oppressor",
+      "rdfs:comment": "Oppressing nation or ruler the judge delivered Israel from.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Passages",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Passages",
+      "rdfs:comment": "Semicolon-separated passages where the manifestation appears (KJV references).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Person",
+      "@type": "owl:Class",
+      "rdfs:label": "Person",
+      "rdfs:comment": "An individual human named in the Old or New Testament. Spiritual beings, deities, animals and places are out of scope.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:PersonId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:FirstName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:FamilyName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DisplayName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AlsoKnownAs"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Gender"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:PlaceOfBirth"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:PlaceOfDeath"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:YearOfBirth"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:YearOfDeath"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:YearOfBirthLabel"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:YearOfDeathLabel"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:MannerOfDeath"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Testament"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AppearsInBothTestaments"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Tribe"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Affiliations"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:SummaryOfLife"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:SummarySource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:FirstReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:VerseCount"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Roles"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:NameStatus"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:PersonId",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Person Id",
+      "rdfs:comment": "Stable identifier of the person (source key, e.g. david_994).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:PlaceOfBirth",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Place Of Birth",
+      "rdfs:comment": "Place of birth where known (text; places are not typed).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:PlaceOfDeath",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Place Of Death",
+      "rdfs:comment": "Place of death where known (text; places are not typed).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Practices",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Practices",
+      "rdfs:comment": "Worship practices recorded in scripture, with references.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Priest",
+      "@type": "owl:Class",
+      "rdfs:label": "Priest",
+      "rdfs:comment": "A Person who served in a priestly office, Israelite (Aaronic/Levitical) or foreign.",
+      "rdfs:subClassOf": [
+        {"@id": "bible-people:Person"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:PriestlyOrder"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:IsHighPriest"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ServedAt"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:TenureStartYear"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:TenureEndYear"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:PriestlyOrder",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Priestly Order",
+      "rdfs:comment": "Priestly line or order (Aaronic, Zadokite, Melchizedek, pagan, etc.).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Principality",
+      "@type": "owl:Class",
+      "rdfs:label": "Principality",
+      "rdfs:comment": "A spiritual prince set over a kingdom (the princes of Persia and Grecia, Daniel 10).",
+      "rdfs:subClassOf": [
+        {"@id": "bible-people:SpiritualBeing"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Realm"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:PriorOccupation",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Prior Occupation",
+      "rdfs:comment": "Occupation before the apostolic call.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Prophet",
+      "@type": "owl:Class",
+      "rdfs:label": "Prophet",
+      "rdfs:comment": "A Person who spoke or was recognized as speaking for God, including prophetesses and false prophets (flagged).",
+      "rdfs:subClassOf": [
+        {"@id": "bible-people:Person"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ProphetClass"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:BooksAuthored"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:MinistryStartYear"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:MinistryEndYear"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Audience"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:IsTrueProphet"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:ProphetClass",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Prophet Class",
+      "rdfs:comment": "Major, Minor, Non-Writing, Prophetess, New Testament or False Prophet.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Rank",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Rank",
+      "rdfs:comment": "Angel, Archangel (Michael) or Seraph.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Realm",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Realm",
+      "rdfs:comment": "The kingdom the principality is set over (Daniel 10).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:ReignEndLabel",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Reign End Label",
+      "rdfs:comment": "Reign end for display.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:ReignEndYear",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Reign End Year",
+      "rdfs:comment": "Approximate last year of reign; negative = BC.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:ReignLengthYears",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Reign Length Years",
+      "rdfs:comment": "Length of reign in years (approximate; co-regencies included).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:ReignStartLabel",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Reign Start Label",
+      "rdfs:comment": "Reign start for display.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:ReignStartYear",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Reign Start Year",
+      "rdfs:comment": "Approximate first year of reign; negative = BC.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:RelationshipSource",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Relationship Source",
+      "rdfs:comment": "Theographic (structured genealogy data) or Curated (narrative edges added for this project).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Roles",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Roles",
+      "rdfs:comment": "All roles held (King, Apostle, Prophet, Judge, Priest), semicolon-separated. The instance type is the primary role.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:RoyalTitle",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Royal Title",
+      "rdfs:comment": "King, Queen, Pharaoh, Emperor, Tetrarch, Ethnarch, etc.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:ScriptureReference",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Scripture Reference",
+      "rdfs:comment": "Scripture reference supporting the relationship.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:ServedAt",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Served At",
+      "rdfs:comment": "Sanctuary or setting of service.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:SpiritualBeing",
+      "@type": "owl:Class",
+      "rdfs:label": "Spiritual Being",
+      "rdfs:comment": "An angel, demon, other spirit, Satan, or a pagan deity named in scripture. Not a Person. God and the Holy Spirit are deliberately not modelled.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:BeingId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DisplayName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AlsoKnownAs"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:BeingKind"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:NameStatus"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Testament"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:AppearsInBothTestaments"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:BeingSummary"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:SummarySource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:FirstReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:VerseCount"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-people:SummaryOfLife",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Summary Of Life",
+      "rdfs:comment": "Short biography.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:SummarySource",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Summary Source",
+      "rdfs:comment": "Origin of the summary: Curated, Easton's Bible Dictionary, or Generated from structured data.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:TenureEndYear",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Tenure End Year",
+      "rdfs:comment": "Approximate end of tenure; negative = BC.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:TenureStartYear",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Tenure Start Year",
+      "rdfs:comment": "Approximate start of tenure; negative = BC.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Testament",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Testament",
+      "rdfs:comment": "Old Testament or New Testament, by where the person first appears.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:Tribe",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Tribe",
+      "rdfs:comment": "Tribe of Israel where known.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:TribeOfOrigin",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Tribe Of Origin",
+      "rdfs:comment": "Tribe the judge came from.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:VerseCount",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Verse Count",
+      "rdfs:comment": "Number of verses that mention the person.",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-people:YearOfBirth",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Year Of Birth",
+      "rdfs:comment": "Approximate year of birth; negative = BC, positive = AD.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:YearOfBirthLabel",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Year Of Birth Label",
+      "rdfs:comment": "Year of birth for display (e.g. 1040 BC).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:YearOfDeath",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Year Of Death",
+      "rdfs:comment": "Approximate year of death; negative = BC, positive = AD.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:YearOfDeathLabel",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Year Of Death Label",
+      "rdfs:comment": "Year of death for display (e.g. AD 30).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:YearsJudged",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Years Judged",
+      "rdfs:comment": "Years the judge led Israel (or rest that followed).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-people:accompanied",
+      "@type": "owl:Class",
+      "rdfs:label": "accompanied",
+      "rdfs:comment": "Subject travelled with or ministered alongside the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "accompaniedBy",
+      "inverseProperty": "bible-people:accompaniedBy",
+      "traversalProperty": "bible-people:accompanied/traversal"
+    },
+    {
+      "@id": "bible-people:accompanied/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "accompanied",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:accompaniedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "accompaniedBy",
+      "owl:inverseOf": {"@id": "bible-people:accompanied/traversal"}
+    },
+    {
+      "@id": "bible-people:accused",
+      "@type": "owl:Class",
+      "rdfs:label": "accused",
+      "rdfs:comment": "Subject accused the object before God.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Person"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "accusedBy",
+      "inverseProperty": "bible-people:accusedBy",
+      "traversalProperty": "bible-people:accused/traversal"
+    },
+    {
+      "@id": "bible-people:accused/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "accused",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Person"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:accusedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "accusedBy",
+      "owl:inverseOf": {"@id": "bible-people:accused/traversal"}
+    },
+    {
+      "@id": "bible-people:addressedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "addressedBy",
+      "owl:inverseOf": {"@id": "bible-people:wroteTo/traversal"}
+    },
+    {
+      "@id": "bible-people:adopted",
+      "@type": "owl:Class",
+      "rdfs:label": "adopted",
+      "rdfs:comment": "Subject raised the object as their own child.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "adoptedBy",
+      "inverseProperty": "bible-people:adoptedBy",
+      "traversalProperty": "bible-people:adopted/traversal"
+    },
+    {
+      "@id": "bible-people:adopted/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "adopted",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:adoptedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "adoptedBy",
+      "owl:inverseOf": {"@id": "bible-people:adopted/traversal"}
+    },
+    {
+      "@id": "bible-people:afflicted",
+      "@type": "owl:Class",
+      "rdfs:label": "afflicted",
+      "rdfs:comment": "Subject afflicted the object with illness or torment.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Person"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "afflictedBy",
+      "inverseProperty": "bible-people:afflictedBy",
+      "traversalProperty": "bible-people:afflicted/traversal"
+    },
+    {
+      "@id": "bible-people:afflicted/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "afflicted",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Person"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:afflictedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "afflictedBy",
+      "owl:inverseOf": {"@id": "bible-people:afflicted/traversal"}
+    },
+    {
+      "@id": "bible-people:announcedTo",
+      "@type": "owl:Class",
+      "rdfs:label": "announced to",
+      "rdfs:comment": "Subject (a messenger) announced a birth, event or message to the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Person"}, {"@id": "bible-people:Manifestation"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "receivedAnnouncementFrom",
+      "inverseProperty": "bible-people:receivedAnnouncementFrom",
+      "traversalProperty": "bible-people:announcedTo/traversal"
+    },
+    {
+      "@id": "bible-people:announcedTo/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "announced to",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Person"}, {"@id": "bible-people:Manifestation"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:anointed",
+      "@type": "owl:Class",
+      "rdfs:label": "anointed",
+      "rdfs:comment": "Subject anointed the object for an office.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "anointedBy",
+      "inverseProperty": "bible-people:anointedBy",
+      "traversalProperty": "bible-people:anointed/traversal"
+    },
+    {
+      "@id": "bible-people:anointed/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "anointed",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:anointedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "anointedBy",
+      "owl:inverseOf": {"@id": "bible-people:anointed/traversal"}
+    },
+    {
+      "@id": "bible-people:appearedTo",
+      "@type": "owl:Class",
+      "rdfs:label": "appeared to",
+      "rdfs:comment": "Subject (a spiritual being) appeared to the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Person"}, {"@id": "bible-people:Manifestation"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "sawAppearanceOf",
+      "inverseProperty": "bible-people:sawAppearanceOf",
+      "traversalProperty": "bible-people:appearedTo/traversal"
+    },
+    {
+      "@id": "bible-people:appearedTo/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "appeared to",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Person"}, {"@id": "bible-people:Manifestation"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:appointed",
+      "@type": "owl:Class",
+      "rdfs:label": "appointed",
+      "rdfs:comment": "Subject appointed the object to a position or task.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "appointedBy",
+      "inverseProperty": "bible-people:appointedBy",
+      "traversalProperty": "bible-people:appointed/traversal"
+    },
+    {
+      "@id": "bible-people:appointed/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "appointed",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:appointedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "appointedBy",
+      "owl:inverseOf": {"@id": "bible-people:appointed/traversal"}
+    },
+    {
+      "@id": "bible-people:baptized",
+      "@type": "owl:Class",
+      "rdfs:label": "baptized",
+      "rdfs:comment": "Subject baptized the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "baptizedBy",
+      "inverseProperty": "bible-people:baptizedBy",
+      "traversalProperty": "bible-people:baptized/traversal"
+    },
+    {
+      "@id": "bible-people:baptized/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "baptized",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:baptizedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "baptizedBy",
+      "owl:inverseOf": {"@id": "bible-people:baptized/traversal"}
+    },
+    {
+      "@id": "bible-people:begot",
+      "@type": "owl:Class",
+      "rdfs:label": "begot",
+      "rdfs:comment": "Subject is a parent (father or mother) of the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "begottenBy",
+      "inverseProperty": "bible-people:begottenBy",
+      "traversalProperty": "bible-people:begot/traversal"
+    },
+    {
+      "@id": "bible-people:begot/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "begot",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:begottenBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "begottenBy",
+      "owl:inverseOf": {"@id": "bible-people:begot/traversal"}
+    },
+    {
+      "@id": "bible-people:betrayed",
+      "@type": "owl:Class",
+      "rdfs:label": "betrayed",
+      "rdfs:comment": "Subject betrayed the trust of the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "betrayedBy",
+      "inverseProperty": "bible-people:betrayedBy",
+      "traversalProperty": "bible-people:betrayed/traversal"
+    },
+    {
+      "@id": "bible-people:betrayed/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "betrayed",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:betrayedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "betrayedBy",
+      "owl:inverseOf": {"@id": "bible-people:betrayed/traversal"}
+    },
+    {
+      "@id": "bible-people:blessed",
+      "@type": "owl:Class",
+      "rdfs:label": "blessed",
+      "rdfs:comment": "Subject pronounced a blessing on the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "blessedBy",
+      "inverseProperty": "bible-people:blessedBy",
+      "traversalProperty": "bible-people:blessed/traversal"
+    },
+    {
+      "@id": "bible-people:blessed/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "blessed",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:blessedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "blessedBy",
+      "owl:inverseOf": {"@id": "bible-people:blessed/traversal"}
+    },
+    {
+      "@id": "bible-people:captured",
+      "@type": "owl:Class",
+      "rdfs:label": "captured",
+      "rdfs:comment": "Subject took the object captive.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "capturedBy",
+      "inverseProperty": "bible-people:capturedBy",
+      "traversalProperty": "bible-people:captured/traversal"
+    },
+    {
+      "@id": "bible-people:captured/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "captured",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:capturedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "capturedBy",
+      "owl:inverseOf": {"@id": "bible-people:captured/traversal"}
+    },
+    {
+      "@id": "bible-people:castOut",
+      "@type": "owl:Class",
+      "rdfs:label": "cast out",
+      "rdfs:comment": "Subject cast the object (a spirit) out of the person it possessed.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:SpiritualBeing"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "castOutBy",
+      "inverseProperty": "bible-people:castOutBy",
+      "traversalProperty": "bible-people:castOut/traversal"
+    },
+    {
+      "@id": "bible-people:castOut/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "cast out",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:SpiritualBeing"}
+    },
+    {
+      "@id": "bible-people:castOutBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "castOutBy",
+      "owl:inverseOf": {"@id": "bible-people:castOut/traversal"}
+    },
+    {
+      "@id": "bible-people:commissioned",
+      "@type": "owl:Class",
+      "rdfs:label": "commissioned",
+      "rdfs:comment": "Subject charged, sent or called the object to a mission.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "commissionedBy",
+      "inverseProperty": "bible-people:commissionedBy",
+      "traversalProperty": "bible-people:commissioned/traversal"
+    },
+    {
+      "@id": "bible-people:commissioned/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "commissioned",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:commissionedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "commissionedBy",
+      "owl:inverseOf": {"@id": "bible-people:commissioned/traversal"}
+    },
+    {
+      "@id": "bible-people:cursed",
+      "@type": "owl:Class",
+      "rdfs:label": "cursed",
+      "rdfs:comment": "Subject pronounced a curse or judgment on the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "cursedBy",
+      "inverseProperty": "bible-people:cursedBy",
+      "traversalProperty": "bible-people:cursed/traversal"
+    },
+    {
+      "@id": "bible-people:cursed/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "cursed",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:cursedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "cursedBy",
+      "owl:inverseOf": {"@id": "bible-people:cursed/traversal"}
+    },
+    {
+      "@id": "bible-people:deceived",
+      "@type": "owl:Class",
+      "rdfs:label": "deceived",
+      "rdfs:comment": "Subject deliberately misled the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "deceivedBy",
+      "inverseProperty": "bible-people:deceivedBy",
+      "traversalProperty": "bible-people:deceived/traversal"
+    },
+    {
+      "@id": "bible-people:deceived/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "deceived",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:deceivedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "deceivedBy",
+      "owl:inverseOf": {"@id": "bible-people:deceived/traversal"}
+    },
+    {
+      "@id": "bible-people:defeated",
+      "@type": "owl:Class",
+      "rdfs:label": "defeated",
+      "rdfs:comment": "Subject defeated the object (or the object's forces) in battle.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "defeatedBy",
+      "inverseProperty": "bible-people:defeatedBy",
+      "traversalProperty": "bible-people:defeated/traversal"
+    },
+    {
+      "@id": "bible-people:defeated/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "defeated",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:defeatedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "defeatedBy",
+      "owl:inverseOf": {"@id": "bible-people:defeated/traversal"}
+    },
+    {
+      "@id": "bible-people:denied",
+      "@type": "owl:Class",
+      "rdfs:label": "denied",
+      "rdfs:comment": "Subject publicly disowned the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "deniedBy",
+      "inverseProperty": "bible-people:deniedBy",
+      "traversalProperty": "bible-people:denied/traversal"
+    },
+    {
+      "@id": "bible-people:denied/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "denied",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:deniedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "deniedBy",
+      "owl:inverseOf": {"@id": "bible-people:denied/traversal"}
+    },
+    {
+      "@id": "bible-people:exiled",
+      "@type": "owl:Class",
+      "rdfs:label": "exiled",
+      "rdfs:comment": "Subject banished or expelled the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "exiledBy",
+      "inverseProperty": "bible-people:exiledBy",
+      "traversalProperty": "bible-people:exiled/traversal"
+    },
+    {
+      "@id": "bible-people:exiled/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "exiled",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:exiledBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "exiledBy",
+      "owl:inverseOf": {"@id": "bible-people:exiled/traversal"}
+    },
+    {
+      "@id": "bible-people:followed",
+      "@type": "owl:Class",
+      "rdfs:label": "followed",
+      "rdfs:comment": "Subject followed the object as disciple, adherent or loyal supporter.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "followedBy",
+      "inverseProperty": "bible-people:followedBy",
+      "traversalProperty": "bible-people:followed/traversal"
+    },
+    {
+      "@id": "bible-people:followed/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "followed",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:followedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "followedBy",
+      "owl:inverseOf": {"@id": "bible-people:followed/traversal"}
+    },
+    {
+      "@id": "bible-people:freed",
+      "@type": "owl:Class",
+      "rdfs:label": "freed",
+      "rdfs:comment": "Subject released the object from captivity, prison or slavery.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "freedBy",
+      "inverseProperty": "bible-people:freedBy",
+      "traversalProperty": "bible-people:freed/traversal"
+    },
+    {
+      "@id": "bible-people:freed/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "freed",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:freedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "freedBy",
+      "owl:inverseOf": {"@id": "bible-people:freed/traversal"}
+    },
+    {
+      "@id": "bible-people:halfSiblingOf",
+      "@type": "owl:Class",
+      "rdfs:label": "halfSiblingOf",
+      "rdfs:comment": "Subject and object share one parent (symmetric; stored once per pair).",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "traversalProperty": "bible-people:halfSiblingOf/traversal"
+    },
+    {
+      "@id": "bible-people:halfSiblingOf/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "halfSiblingOf",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:hasPerson",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "hasPerson",
+      "owl:inverseOf": {"@id": "bible-people:personOf/traversal"}
+    },
+    {
+      "@id": "bible-people:healed",
+      "@type": "owl:Class",
+      "rdfs:label": "healed",
+      "rdfs:comment": "Subject healed the object of illness or affliction.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "healedBy",
+      "inverseProperty": "bible-people:healedBy",
+      "traversalProperty": "bible-people:healed/traversal"
+    },
+    {
+      "@id": "bible-people:healed/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "healed",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:healedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "healedBy",
+      "owl:inverseOf": {"@id": "bible-people:healed/traversal"}
+    },
+    {
+      "@id": "bible-people:identifiedAs",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "identifiedAs",
+      "owl:inverseOf": {"@id": "bible-people:identifiedWith/traversal"}
+    },
+    {
+      "@id": "bible-people:identifiedWith",
+      "@type": "owl:Class",
+      "rdfs:label": "identified with",
+      "rdfs:comment": "Subject manifestation is the same as the object node (e.g. the Incarnation is Jesus of Nazareth; Christ as Melchizedek). Interpretation says whether the text states it or tradition reads it so.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Manifestation"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Interpretation"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "identifiedAs",
+      "inverseProperty": "bible-people:identifiedAs",
+      "traversalProperty": "bible-people:identifiedWith/traversal"
+    },
+    {
+      "@id": "bible-people:identifiedWith/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "identified with",
+      "rdfs:domain": {"@id": "bible-people:Manifestation"},
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:imprisoned",
+      "@type": "owl:Class",
+      "rdfs:label": "imprisoned",
+      "rdfs:comment": "Subject put the object in prison or custody.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "imprisonedBy",
+      "inverseProperty": "bible-people:imprisonedBy",
+      "traversalProperty": "bible-people:imprisoned/traversal"
+    },
+    {
+      "@id": "bible-people:imprisoned/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "imprisoned",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:imprisonedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "imprisonedBy",
+      "owl:inverseOf": {"@id": "bible-people:imprisoned/traversal"}
+    },
+    {
+      "@id": "bible-people:killed",
+      "@type": "owl:Class",
+      "rdfs:label": "killed",
+      "rdfs:comment": "Subject killed the object, directly or by order.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "killedBy",
+      "inverseProperty": "bible-people:killedBy",
+      "traversalProperty": "bible-people:killed/traversal"
+    },
+    {
+      "@id": "bible-people:killed/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "killed",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:killedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "killedBy",
+      "owl:inverseOf": {"@id": "bible-people:killed/traversal"}
+    },
+    {
+      "@id": "bible-people:manifestationOf",
+      "@type": "owl:Class",
+      "rdfs:label": "manifestation of",
+      "rdfs:comment": "Subject is a manifestation (appearance, voice, sign or state) of the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Manifestation"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:DivinePerson"}, {"@id": "bible-people:Godhead"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "manifestedAs",
+      "inverseProperty": "bible-people:manifestedAs",
+      "traversalProperty": "bible-people:manifestationOf/traversal"
+    },
+    {
+      "@id": "bible-people:manifestationOf/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "manifestation of",
+      "rdfs:domain": {"@id": "bible-people:Manifestation"},
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:DivinePerson"}, {"@id": "bible-people:Godhead"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:manifestedAs",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "manifestedAs",
+      "owl:inverseOf": {"@id": "bible-people:manifestationOf/traversal"}
+    },
+    {
+      "@id": "bible-people:married",
+      "@type": "owl:Class",
+      "rdfs:label": "married",
+      "rdfs:comment": "Subject and object were husband and wife (symmetric; stored once per couple).",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "traversalProperty": "bible-people:married/traversal"
+    },
+    {
+      "@id": "bible-people:married/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "married",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:mentored",
+      "@type": "owl:Class",
+      "rdfs:label": "mentored",
+      "rdfs:comment": "Subject taught, trained or guided the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "mentoredBy",
+      "inverseProperty": "bible-people:mentoredBy",
+      "traversalProperty": "bible-people:mentored/traversal"
+    },
+    {
+      "@id": "bible-people:mentored/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "mentored",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:mentoredBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "mentoredBy",
+      "owl:inverseOf": {"@id": "bible-people:mentored/traversal"}
+    },
+    {
+      "@id": "bible-people:ministeredTo",
+      "@type": "owl:Class",
+      "rdfs:label": "ministered to",
+      "rdfs:comment": "Subject strengthened, fed or attended to the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Person"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "ministeredToBy",
+      "inverseProperty": "bible-people:ministeredToBy",
+      "traversalProperty": "bible-people:ministeredTo/traversal"
+    },
+    {
+      "@id": "bible-people:ministeredTo/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "ministered to",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Person"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:ministeredToBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "ministeredToBy",
+      "owl:inverseOf": {"@id": "bible-people:ministeredTo/traversal"}
+    },
+    {
+      "@id": "bible-people:opposed",
+      "@type": "owl:Class",
+      "rdfs:label": "opposed",
+      "rdfs:comment": "Subject opposed, conspired against or rebelled against the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "opposedBy",
+      "inverseProperty": "bible-people:opposedBy",
+      "traversalProperty": "bible-people:opposed/traversal"
+    },
+    {
+      "@id": "bible-people:opposed/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "opposed",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:opposedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "opposedBy",
+      "owl:inverseOf": {"@id": "bible-people:opposed/traversal"}
+    },
+    {
+      "@id": "bible-people:personOf",
+      "@type": "owl:Class",
+      "rdfs:label": "person of",
+      "rdfs:comment": "Subject is one of the three persons of the one God.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:DivinePerson"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Godhead"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "hasPerson",
+      "inverseProperty": "bible-people:hasPerson",
+      "traversalProperty": "bible-people:personOf/traversal"
+    },
+    {
+      "@id": "bible-people:personOf/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "person of",
+      "rdfs:domain": {"@id": "bible-people:DivinePerson"},
+      "rdfs:range": {"@id": "bible-people:Godhead"}
+    },
+    {
+      "@id": "bible-people:possessed",
+      "@type": "owl:Class",
+      "rdfs:label": "possessed",
+      "rdfs:comment": "Subject (a spirit) possessed or entered the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:SpiritualBeing"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "possessedBy",
+      "inverseProperty": "bible-people:possessedBy",
+      "traversalProperty": "bible-people:possessed/traversal"
+    },
+    {
+      "@id": "bible-people:possessed/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "possessed",
+      "rdfs:domain": {"@id": "bible-people:SpiritualBeing"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:possessedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "possessedBy",
+      "owl:inverseOf": {"@id": "bible-people:possessed/traversal"}
+    },
+    {
+      "@id": "bible-people:pursued",
+      "@type": "owl:Class",
+      "rdfs:label": "pursued",
+      "rdfs:comment": "Subject hunted or chased the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "pursuedBy",
+      "inverseProperty": "bible-people:pursuedBy",
+      "traversalProperty": "bible-people:pursued/traversal"
+    },
+    {
+      "@id": "bible-people:pursued/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "pursued",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:pursuedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "pursuedBy",
+      "owl:inverseOf": {"@id": "bible-people:pursued/traversal"}
+    },
+    {
+      "@id": "bible-people:raisedFromDead",
+      "@type": "owl:Class",
+      "rdfs:label": "raisedFromDead",
+      "rdfs:comment": "Subject raised the object from death.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "raisedFromDeadBy",
+      "inverseProperty": "bible-people:raisedFromDeadBy",
+      "traversalProperty": "bible-people:raisedFromDead/traversal"
+    },
+    {
+      "@id": "bible-people:raisedFromDead/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "raisedFromDead",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:raisedFromDeadBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "raisedFromDeadBy",
+      "owl:inverseOf": {"@id": "bible-people:raisedFromDead/traversal"}
+    },
+    {
+      "@id": "bible-people:rebuked",
+      "@type": "owl:Class",
+      "rdfs:label": "rebuked",
+      "rdfs:comment": "Subject rebuked or confronted the object for wrongdoing.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "rebukedBy",
+      "inverseProperty": "bible-people:rebukedBy",
+      "traversalProperty": "bible-people:rebuked/traversal"
+    },
+    {
+      "@id": "bible-people:rebuked/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "rebuked",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:rebukedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "rebukedBy",
+      "owl:inverseOf": {"@id": "bible-people:rebuked/traversal"}
+    },
+    {
+      "@id": "bible-people:receivedAnnouncementFrom",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "receivedAnnouncementFrom",
+      "owl:inverseOf": {"@id": "bible-people:announcedTo/traversal"}
+    },
+    {
+      "@id": "bible-people:rescued",
+      "@type": "owl:Class",
+      "rdfs:label": "rescued",
+      "rdfs:comment": "Subject saved or protected the object from danger.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "rescuedBy",
+      "inverseProperty": "bible-people:rescuedBy",
+      "traversalProperty": "bible-people:rescued/traversal"
+    },
+    {
+      "@id": "bible-people:rescued/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "rescued",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:rescuedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "rescuedBy",
+      "owl:inverseOf": {"@id": "bible-people:rescued/traversal"}
+    },
+    {
+      "@id": "bible-people:sawAppearanceOf",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "sawAppearanceOf",
+      "owl:inverseOf": {"@id": "bible-people:appearedTo/traversal"}
+    },
+    {
+      "@id": "bible-people:sentenced",
+      "@type": "owl:Class",
+      "rdfs:label": "sentenced",
+      "rdfs:comment": "Subject condemned or ordered the punishment or execution of the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "sentencedBy",
+      "inverseProperty": "bible-people:sentencedBy",
+      "traversalProperty": "bible-people:sentenced/traversal"
+    },
+    {
+      "@id": "bible-people:sentenced/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "sentenced",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:sentencedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "sentencedBy",
+      "owl:inverseOf": {"@id": "bible-people:sentenced/traversal"}
+    },
+    {
+      "@id": "bible-people:served",
+      "@type": "owl:Class",
+      "rdfs:label": "served",
+      "rdfs:comment": "Subject served the object as servant, official, soldier or assistant.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "servedBy",
+      "inverseProperty": "bible-people:servedBy",
+      "traversalProperty": "bible-people:served/traversal"
+    },
+    {
+      "@id": "bible-people:served/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "served",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:servedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "servedBy",
+      "owl:inverseOf": {"@id": "bible-people:served/traversal"}
+    },
+    {
+      "@id": "bible-people:siblingOf",
+      "@type": "owl:Class",
+      "rdfs:label": "siblingOf",
+      "rdfs:comment": "Subject and object share both parents (symmetric; stored once per pair).",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "traversalProperty": "bible-people:siblingOf/traversal"
+    },
+    {
+      "@id": "bible-people:siblingOf/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "siblingOf",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:succeeded",
+      "@type": "owl:Class",
+      "rdfs:label": "succeeded",
+      "rdfs:comment": "Subject succeeded the object in an office (throne, priesthood, prophetic or apostolic office).",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "succeededBy",
+      "inverseProperty": "bible-people:succeededBy",
+      "traversalProperty": "bible-people:succeeded/traversal"
+    },
+    {
+      "@id": "bible-people:succeeded/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "succeeded",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-people:succeededBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "succeededBy",
+      "owl:inverseOf": {"@id": "bible-people:succeeded/traversal"}
+    },
+    {
+      "@id": "bible-people:tempted",
+      "@type": "owl:Class",
+      "rdfs:label": "tempted",
+      "rdfs:comment": "Subject tempted or incited the object to sin.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Source"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Person"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+            }
+          }
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "temptedBy",
+      "inverseProperty": "bible-people:temptedBy",
+      "traversalProperty": "bible-people:tempted/traversal"
+    },
+    {
+      "@id": "bible-people:tempted/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "tempted",
+      "rdfs:domain": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Person"}]
+        }
+      },
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-people:temptedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "temptedBy",
+      "owl:inverseOf": {"@id": "bible-people:tempted/traversal"}
+    },
+    {
+      "@id": "bible-people:worshipped",
+      "@type": "owl:Class",
+      "rdfs:label": "worshipped",
+      "rdfs:comment": "Subject worshipped, served or consulted the object (a deity).",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:SpiritualBeing"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "worshippedBy",
+      "inverseProperty": "bible-people:worshippedBy",
+      "traversalProperty": "bible-people:worshipped/traversal"
+    },
+    {
+      "@id": "bible-people:worshipped/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "worshipped",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:SpiritualBeing"}
+    },
+    {
+      "@id": "bible-people:worshippedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "worshippedBy",
+      "owl:inverseOf": {"@id": "bible-people:worshipped/traversal"}
+    },
+    {
+      "@id": "bible-people:wroteTo",
+      "@type": "owl:Class",
+      "rdfs:label": "wroteTo",
+      "rdfs:comment": "Subject addressed a letter or book to the object.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:ScriptureReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:RelationshipSource"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ],
+      "inverseName": "addressedBy",
+      "inverseProperty": "bible-people:addressedBy",
+      "traversalProperty": "bible-people:wroteTo/traversal"
+    },
+    {
+      "@id": "bible-people:wroteTo/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "wroteTo",
+      "rdfs:domain": {"@id": "bible-people:Person"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    }
+  ]
+}

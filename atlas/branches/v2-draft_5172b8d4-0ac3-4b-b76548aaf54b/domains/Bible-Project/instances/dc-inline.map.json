@@ -1,0 +1,199 @@
+[
+  {
+    "id": "dc-span",
+    "name": "document-core Span",
+    "type": "urn:atlas:ontology:document-core:Span",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Span/[Doc]; one instance per row of doc.v_atlas_span.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Span/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "Text",
+        "data": "[p.text]",
+        "wrap": false
+      },
+      {
+        "name": "Value",
+        "data": "[p.value]",
+        "wrap": false
+      },
+      {
+        "name": "SpanId",
+        "data": "[p.span_id]",
+        "wrap": false
+      },
+      {
+        "name": "SpanType",
+        "data": "[p.span_type]",
+        "wrap": false
+      },
+      {
+        "name": "Occurrence",
+        "data": "[p.occurrence]",
+        "wrap": false
+      },
+      {
+        "name": "StartOffset",
+        "data": "[p.start_offset]",
+        "wrap": false
+      },
+      {
+        "name": "EndOffset",
+        "data": "[p.end_offset]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:Text": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Text]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Value": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Value]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:SpanId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SpanId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:SpanType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SpanType]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Occurrence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Occurrence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:StartOffset": [
+        {
+          "type": "StaticStrategy",
+          "value": "[StartOffset]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:EndOffset": [
+        {
+          "type": "StaticStrategy",
+          "value": "[EndOffset]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-annotation",
+    "name": "document-core Annotation",
+    "type": "urn:atlas:ontology:document-core:Annotation",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Annotation/[Doc]; one instance per row of doc.v_atlas_annotation.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Annotation/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "Created",
+        "data": "[p.created]",
+        "wrap": false
+      },
+      {
+        "name": "AnnotationId",
+        "data": "[p.annotation_id]",
+        "wrap": false
+      },
+      {
+        "name": "Motivation",
+        "data": "[p.motivation]",
+        "wrap": false
+      },
+      {
+        "name": "Body",
+        "data": "[p.body]",
+        "wrap": false
+      },
+      {
+        "name": "Author",
+        "data": "[p.author]",
+        "wrap": false
+      },
+      {
+        "name": "IsFromSource",
+        "data": "[p.is_from_source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:Created": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Created]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:AnnotationId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AnnotationId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Motivation": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Motivation]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Body": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Body]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Author": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Author]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsFromSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsFromSource]"
+        }
+      ]
+    }
+  }
+]

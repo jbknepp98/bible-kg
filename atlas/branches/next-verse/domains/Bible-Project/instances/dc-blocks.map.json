@@ -1,0 +1,3480 @@
+[
+  {
+    "id": "dc-section",
+    "name": "document-core Section",
+    "type": "urn:atlas:ontology:document-core:Section",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Section/[Doc]; one instance per row of doc.v_atlas_section.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Section/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "Title",
+        "data": "[p.title]",
+        "wrap": false
+      },
+      {
+        "name": "Outline",
+        "data": "[p.outline]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Role",
+        "data": "[p.role]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "Level",
+        "data": "[p.level]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:Title": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Title]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Outline": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Outline]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Role": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Role]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Level": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Level]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-record",
+    "name": "document-core Record",
+    "type": "urn:atlas:ontology:document-core:Record",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Record/[Doc]; one instance per row of doc.v_atlas_record.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Record/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "Title",
+        "data": "[p.title]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Role",
+        "data": "[p.role]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "RecordType",
+        "data": "[p.record_type]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:Title": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Title]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Role": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Role]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:RecordType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[RecordType]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-paragraph",
+    "name": "document-core Paragraph",
+    "type": "urn:atlas:ontology:document-core:Paragraph",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Paragraph/[Doc]; one instance per row of doc.v_atlas_paragraph.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Paragraph/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Role",
+        "data": "[p.role]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "Text",
+        "data": "[p.text]",
+        "wrap": false
+      },
+      {
+        "name": "Markdown",
+        "data": "[p.markdown]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Role": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Role]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Text": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Text]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Markdown": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Markdown]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-line",
+    "name": "document-core Line",
+    "type": "urn:atlas:ontology:document-core:Line",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Line/[Doc]; one instance per row of doc.v_atlas_line.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Line/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Role",
+        "data": "[p.role]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "Text",
+        "data": "[p.text]",
+        "wrap": false
+      },
+      {
+        "name": "Markdown",
+        "data": "[p.markdown]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "LineNumber",
+        "data": "[p.line_number]",
+        "wrap": false
+      },
+      {
+        "name": "Indent",
+        "data": "[p.indent]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Role": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Role]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Text": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Text]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Markdown": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Markdown]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:LineNumber": [
+        {
+          "type": "StaticStrategy",
+          "value": "[LineNumber]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Indent": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Indent]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-list",
+    "name": "document-core List",
+    "type": "urn:atlas:ontology:document-core:List",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/List/[Doc]; one instance per row of doc.v_atlas_list.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/List/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "IsOrdered",
+        "data": "[p.is_ordered]",
+        "wrap": false
+      },
+      {
+        "name": "ListStyle",
+        "data": "[p.list_style]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsOrdered": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsOrdered]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:ListStyle": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ListStyle]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-listitem",
+    "name": "document-core ListItem",
+    "type": "urn:atlas:ontology:document-core:ListItem",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/ListItem/[Doc]; one instance per row of doc.v_atlas_listitem.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/ListItem/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Role",
+        "data": "[p.role]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "Text",
+        "data": "[p.text]",
+        "wrap": false
+      },
+      {
+        "name": "Markdown",
+        "data": "[p.markdown]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Role": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Role]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Text": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Text]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Markdown": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Markdown]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-table",
+    "name": "document-core Table",
+    "type": "urn:atlas:ontology:document-core:Table",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Table/[Doc]; one instance per row of doc.v_atlas_table.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Table/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "Title",
+        "data": "[p.title]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "Caption",
+        "data": "[p.caption]",
+        "wrap": false
+      },
+      {
+        "name": "GridMarkdown",
+        "data": "[p.grid_markdown]",
+        "wrap": false
+      },
+      {
+        "name": "RowCount",
+        "data": "[p.row_count]",
+        "wrap": false
+      },
+      {
+        "name": "ColumnCount",
+        "data": "[p.column_count]",
+        "wrap": false
+      },
+      {
+        "name": "CellsMaterialized",
+        "data": "[p.cells_materialized]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:Title": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Title]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Caption": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Caption]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:GridMarkdown": [
+        {
+          "type": "StaticStrategy",
+          "value": "[GridMarkdown]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:RowCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[RowCount]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:ColumnCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ColumnCount]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:CellsMaterialized": [
+        {
+          "type": "StaticStrategy",
+          "value": "[CellsMaterialized]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-row",
+    "name": "document-core Row",
+    "type": "urn:atlas:ontology:document-core:Row",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Row/[Doc]; one instance per row of doc.v_atlas_row.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Row/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "RowRole",
+        "data": "[p.row_role]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:RowRole": [
+        {
+          "type": "StaticStrategy",
+          "value": "[RowRole]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-cell",
+    "name": "document-core Cell",
+    "type": "urn:atlas:ontology:document-core:Cell",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Cell/[Doc]; one instance per row of doc.v_atlas_cell.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Cell/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "Text",
+        "data": "[p.text]",
+        "wrap": false
+      },
+      {
+        "name": "Markdown",
+        "data": "[p.markdown]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "ColumnIndex",
+        "data": "[p.column_index]",
+        "wrap": false
+      },
+      {
+        "name": "RowSpan",
+        "data": "[p.row_span]",
+        "wrap": false
+      },
+      {
+        "name": "ColSpan",
+        "data": "[p.col_span]",
+        "wrap": false
+      },
+      {
+        "name": "IsHeader",
+        "data": "[p.is_header]",
+        "wrap": false
+      },
+      {
+        "name": "ValueNumber",
+        "data": "[p.value_number]",
+        "wrap": false
+      },
+      {
+        "name": "Unit",
+        "data": "[p.unit]",
+        "wrap": false
+      },
+      {
+        "name": "Comparator",
+        "data": "[p.comparator]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Text": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Text]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Markdown": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Markdown]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:ColumnIndex": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ColumnIndex]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:RowSpan": [
+        {
+          "type": "StaticStrategy",
+          "value": "[RowSpan]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:ColSpan": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ColSpan]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHeader": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHeader]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:ValueNumber": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ValueNumber]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Unit": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Comparator": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Comparator]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-figure",
+    "name": "document-core Figure",
+    "type": "urn:atlas:ontology:document-core:Figure",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Figure/[Doc]; one instance per row of doc.v_atlas_figure.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Figure/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "Title",
+        "data": "[p.title]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "Caption",
+        "data": "[p.caption]",
+        "wrap": false
+      },
+      {
+        "name": "AltText",
+        "data": "[p.alt_text]",
+        "wrap": false
+      },
+      {
+        "name": "ContentWarning",
+        "data": "[p.content_warning]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:Title": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Title]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Caption": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Caption]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:AltText": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AltText]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:ContentWarning": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ContentWarning]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-callout",
+    "name": "document-core Callout",
+    "type": "urn:atlas:ontology:document-core:Callout",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Callout/[Doc]; one instance per row of doc.v_atlas_callout.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Callout/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "Title",
+        "data": "[p.title]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "Text",
+        "data": "[p.text]",
+        "wrap": false
+      },
+      {
+        "name": "Markdown",
+        "data": "[p.markdown]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "CalloutType",
+        "data": "[p.callout_type]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:Title": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Title]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Text": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Text]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Markdown": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Markdown]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:CalloutType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[CalloutType]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-footnote",
+    "name": "document-core Footnote",
+    "type": "urn:atlas:ontology:document-core:Footnote",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Footnote/[Doc]; one instance per row of doc.v_atlas_footnote.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Footnote/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "Text",
+        "data": "[p.text]",
+        "wrap": false
+      },
+      {
+        "name": "Markdown",
+        "data": "[p.markdown]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "Marker",
+        "data": "[p.marker]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Text": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Text]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Markdown": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Markdown]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Marker": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Marker]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-quotation",
+    "name": "document-core Quotation",
+    "type": "urn:atlas:ontology:document-core:Quotation",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Quotation/[Doc]; one instance per row of doc.v_atlas_quotation.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Quotation/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "Text",
+        "data": "[p.text]",
+        "wrap": false
+      },
+      {
+        "name": "Markdown",
+        "data": "[p.markdown]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "Attribution",
+        "data": "[p.attribution]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Text": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Text]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Markdown": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Markdown]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Attribution": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Attribution]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-code",
+    "name": "document-core Code",
+    "type": "urn:atlas:ontology:document-core:Code",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Code/[Doc]; one instance per row of doc.v_atlas_code.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Code/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "Language",
+        "data": "[p.language]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "Text",
+        "data": "[p.text]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:Language": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Language]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Text": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Text]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-turn",
+    "name": "document-core Turn",
+    "type": "urn:atlas:ontology:document-core:Turn",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Turn/[Doc]; one instance per row of doc.v_atlas_turn.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Turn/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "SpeakerLabel",
+        "data": "[p.speaker_label]",
+        "wrap": false
+      },
+      {
+        "name": "Timestamp",
+        "data": "[p.timestamp_text]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:SpeakerLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SpeakerLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Timestamp": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Timestamp]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-field",
+    "name": "document-core Field",
+    "type": "urn:atlas:ontology:document-core:Field",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Field/[Doc]; one instance per row of doc.v_atlas_field.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Field/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "Text",
+        "data": "[p.text]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "ValueNumber",
+        "data": "[p.value_number]",
+        "wrap": false
+      },
+      {
+        "name": "Unit",
+        "data": "[p.unit]",
+        "wrap": false
+      },
+      {
+        "name": "Comparator",
+        "data": "[p.comparator]",
+        "wrap": false
+      },
+      {
+        "name": "FieldType",
+        "data": "[p.field_type]",
+        "wrap": false
+      },
+      {
+        "name": "Value",
+        "data": "[p.value]",
+        "wrap": false
+      },
+      {
+        "name": "Options",
+        "data": "[p.options]",
+        "wrap": false
+      },
+      {
+        "name": "IsRequired",
+        "data": "[p.is_required]",
+        "wrap": false
+      },
+      {
+        "name": "ChoiceGroup",
+        "data": "[p.choice_group]",
+        "wrap": false
+      },
+      {
+        "name": "InputMask",
+        "data": "[p.input_mask]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Text": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Text]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:ValueNumber": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ValueNumber]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Unit": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Unit]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Comparator": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Comparator]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:FieldType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FieldType]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Value": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Value]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Options": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Options]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsRequired": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsRequired]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:ChoiceGroup": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ChoiceGroup]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:InputMask": [
+        {
+          "type": "StaticStrategy",
+          "value": "[InputMask]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-signature",
+    "name": "document-core Signature",
+    "type": "urn:atlas:ontology:document-core:Signature",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Signature/[Doc]; one instance per row of doc.v_atlas_signature.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Signature/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "Text",
+        "data": "[p.text]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "SignatureMeaning",
+        "data": "[p.signature_meaning]",
+        "wrap": false
+      },
+      {
+        "name": "SignerName",
+        "data": "[p.signer_name]",
+        "wrap": false
+      },
+      {
+        "name": "SignerTitle",
+        "data": "[p.signer_title]",
+        "wrap": false
+      },
+      {
+        "name": "SignedAt",
+        "data": "[p.signed_at]",
+        "wrap": false
+      },
+      {
+        "name": "SignatureMethod",
+        "data": "[p.signature_method]",
+        "wrap": false
+      },
+      {
+        "name": "IsSigned",
+        "data": "[p.is_signed]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Text": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Text]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:SignatureMeaning": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SignatureMeaning]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:SignerName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SignerName]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:SignerTitle": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SignerTitle]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:SignedAt": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SignedAt]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:SignatureMethod": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SignatureMethod]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsSigned": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsSigned]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dc-definition",
+    "name": "document-core Definition",
+    "type": "urn:atlas:ontology:document-core:Definition",
+    "instanceId": "[Iid]",
+    "label": "[AtlasLabel]",
+    "description": "Rowset from Connect topic DocCore/Definition/[Doc]; one instance per row of doc.v_atlas_definition.",
+    "sources": {
+      "p": {
+        "bindingPath": "doc-pg/DocCore/Definition/ALL"
+      }
+    },
+    "map": [
+      {
+        "name": "Iid",
+        "data": "[p.iid]",
+        "wrap": false
+      },
+      {
+        "name": "AtlasLabel",
+        "data": "[p.atlas_label]",
+        "wrap": false
+      },
+      {
+        "name": "BlockId",
+        "data": "[p.block_id]",
+        "wrap": false
+      },
+      {
+        "name": "Order",
+        "data": "[p.order_no]",
+        "wrap": false
+      },
+      {
+        "name": "Sequence",
+        "data": "[p.sequence_no]",
+        "wrap": false
+      },
+      {
+        "name": "Label",
+        "data": "[p.label]",
+        "wrap": false
+      },
+      {
+        "name": "Text",
+        "data": "[p.text]",
+        "wrap": false
+      },
+      {
+        "name": "PageStart",
+        "data": "[p.page_start]",
+        "wrap": false
+      },
+      {
+        "name": "PageEnd",
+        "data": "[p.page_end]",
+        "wrap": false
+      },
+      {
+        "name": "IsInFlow",
+        "data": "[p.is_in_flow]",
+        "wrap": false
+      },
+      {
+        "name": "Condition",
+        "data": "[p.condition]",
+        "wrap": false
+      },
+      {
+        "name": "IsPlaceholder",
+        "data": "[p.is_placeholder]",
+        "wrap": false
+      },
+      {
+        "name": "IsHidden",
+        "data": "[p.is_hidden]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayLabel",
+        "data": "[p.display_label]",
+        "wrap": false
+      },
+      {
+        "name": "Term",
+        "data": "[p.term]",
+        "wrap": false
+      },
+      {
+        "name": "DefinitionKind",
+        "data": "[p.definition_kind]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:document-core:BlockId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[BlockId]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Order": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Order]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Sequence": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Sequence]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Label": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Label]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Text": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Text]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageStart": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageStart]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:PageEnd": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PageEnd]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsInFlow": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsInFlow]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Condition": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Condition]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsPlaceholder": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsPlaceholder]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:IsHidden": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IsHidden]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DisplayLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayLabel]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:Term": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Term]"
+        }
+      ],
+      "urn:atlas:ontology:document-core:DefinitionKind": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DefinitionKind]"
+        }
+      ]
+    }
+  }
+]

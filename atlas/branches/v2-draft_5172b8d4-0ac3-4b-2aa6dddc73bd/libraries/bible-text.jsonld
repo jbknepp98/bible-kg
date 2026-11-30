@@ -1,0 +1,710 @@
+{
+  "@context": [
+    "atlas-core.jsonld",
+    "bible-people.jsonld",
+    "bible-places.jsonld",
+    "atlas-common.jsonld",
+    {
+      "bible-text": "urn:atlas:ontology:bible-text:"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "urn:atlas:ontology:bible-text",
+      "@type": "owl:Ontology",
+      "rdfs:label": "bible-text Library",
+      "rdfs:comment": "The text spine of the Bible: books, chapters and verses (KJV text, public domain, via Theographic Bible Metadata, CC BY-SA 4.0), who wrote each book by tradition, and every verse's mentions of people, spiritual beings, God and places."
+    },
+    {
+      "@id": "bible-text:Anchor",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Anchor",
+      "rdfs:comment": "The word in the verse the footnote is attached to (the word just before the footnote mark).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:ApproxYear",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Approximate Year",
+      "rdfs:comment": "Approximate year of the events in the verse (negative = BC; Ussher-based). Absent for 3,078 verses.",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-text:Attribution",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Attribution",
+      "rdfs:comment": "Required attribution for the text or data.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:AuthorTraditional",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Traditional Author",
+      "rdfs:comment": "Author(s) by tradition, as text. writtenBy edges link to the Person nodes.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:AuthorshipConfidence",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Authorship Confidence",
+      "rdfs:comment": "Stated in text, Traditional, or Unknown (e.g. Hebrews).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:Book",
+      "@type": "owl:Class",
+      "rdfs:label": "Book",
+      "rdfs:comment": "One of the 66 books of the Protestant canon. Contains its chapters; writtenBy links to its traditional author(s).",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:BookId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:Name"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:ShortName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:BookOrder"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:Testament"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:Division"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:Genre"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:OriginalLanguage"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:ChapterCount"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:VerseCount"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:AuthorTraditional"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:AuthorshipConfidence"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:CompositionYearStart"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:CompositionYearEnd"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:CompositionDateLabel"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:DatingBasis"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-places:Summary"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-text:BookId",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Book Id",
+      "rdfs:comment": "OSIS book id, e.g. Gen, 1Sam, Rev.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:BookOrder",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Book Order",
+      "rdfs:comment": "Position in the Protestant canon, 1 (Genesis) to 66 (Revelation).",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-text:BsbNote",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "BSB Note",
+      "rdfs:comment": "How the BSB text was handled for this verse (e.g. not in the BSB main text). Not a BSB footnote: footnotes are Note nodes.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:Chapter",
+      "@type": "owl:Class",
+      "rdfs:label": "Chapter",
+      "rdfs:comment": "A chapter of a book. Contains its verses.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:ChapterId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:ChapterNumber"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:VerseCount"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-text:ChapterCount",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Chapter Count",
+      "rdfs:comment": "Number of chapters in the book.",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-text:ChapterId",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Chapter Id",
+      "rdfs:comment": "OSIS chapter id, e.g. Gen.1.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:ChapterNumber",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Chapter Number",
+      "rdfs:comment": "Chapter number within the book.",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-text:CompositionDateLabel",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Composition Date",
+      "rdfs:comment": "Human-readable composition date. Not yet curated.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:CompositionYearEnd",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Composition Year End",
+      "rdfs:comment": "Latest likely year of composition (negative = BC). Not yet curated.",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-text:CompositionYearStart",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Composition Year Start",
+      "rdfs:comment": "Earliest likely year of composition (negative = BC). Not yet curated.",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-text:DatingBasis",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Dating Basis",
+      "rdfs:comment": "Where a date comes from (verse years are Ussher-based and approximate).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:Division",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Division",
+      "rdfs:comment": "Canonical division, e.g. Law, History, Wisdom, Major Prophets, Gospels, Pauline Epistles.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:EsvNote",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "ESV Note",
+      "rdfs:comment": "How the ESV text was handled for this verse (footnoted verse, numbering difference, restored text, import defect fixed). Not an ESV footnote.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:Genre",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Genre",
+      "rdfs:comment": "Narrative, Law, Poetry, Wisdom, Prophecy, Apocalyptic, Gospel or Epistle (curated).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:License",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "License",
+      "rdfs:comment": "Licence of the text or data (KJV public domain; Theographic CC BY-SA 4.0).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:NetNote",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "NET Note",
+      "rdfs:comment": "How the NET text was handled for this verse (omitted verse, different verse numbering). Not a NET footnote: footnotes are Note nodes.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:Note",
+      "@type": "owl:Class",
+      "rdfs:label": "Note",
+      "rdfs:comment": "A translation's footnote on a verse (BSB now; NET's minimal set; more translations later). NoteKind says what it is: alternative rendering, literal meaning, manuscript variant, citation, measurement, translator note or explanation. Linked from its verse by hasNote.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:NoteId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DisplayName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:Translation"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:NoteKind"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:Anchor"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:NoteLabel"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:Text"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-text:NoteId",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Note Id",
+      "rdfs:comment": "Stable footnote key: translation, verse and order, e.g. BSB-Gen-22-14-1.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:NoteKind",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Note Kind",
+      "rdfs:comment": "alternative rendering, literal meaning, manuscript variant, citation, measurement, translator note, verse omitted, or explanation (classified from the wording).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:NoteLabel",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Note Label",
+      "rdfs:comment": "Label the source gives the footnote, where any (e.g. Translator's Note, Psalm title).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:OriginalLanguage",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Original Language",
+      "rdfs:comment": "Hebrew, Greek, or Hebrew and Aramaic (Daniel, Ezra).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:ReferenceLabel",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Reference",
+      "rdfs:comment": "Readable reference, e.g. Genesis 1:1.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:ShortName",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Short Name",
+      "rdfs:comment": "Abbreviated book name.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:Text",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Text",
+      "rdfs:comment": "Verse text in the given translation.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:TextBsb",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Text (BSB)",
+      "rdfs:comment": "Verse text in the Berean Standard Bible (public domain; ebible.org engbsb). Empty for the 16 verses the BSB places in footnotes.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:TextEsv",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Text (ESV)",
+      "rdfs:comment": "Verse text in the English Standard Version: the 2001 original-edition text from an unofficial copy, checked against esv.org and patched (see bible.translation and verse_text.status). Empty for the 16 verses the ESV places in footnotes. ESV® Bible © 2001 by Crossway, used by permission.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:TextKjv",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Text (KJV)",
+      "rdfs:comment": "Verse text in the King James Version (public domain).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:TextNet",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Text (NET)",
+      "rdfs:comment": "Verse text in the NET Bible (©1996, 2019 Biblical Studies Press, used by permission; ebible.org engnet). Empty for omitted verses.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:Translation",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Translation",
+      "rdfs:comment": "Translation code of a VerseText, e.g. KJV, BSB.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:Verse",
+      "@type": "owl:Class",
+      "rdfs:label": "Verse",
+      "rdfs:comment": "A verse (OSIS id e.g. Gen.1.1). Carries the KJV text; mentions links to every person, spiritual being, God, the Holy Spirit and place it names (explicit name mentions as tagged by Theographic; pronouns and titles are not linked).",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:VerseId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:VerseSort"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:ReferenceLabel"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:ChapterNumber"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:VerseNumber"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:ApproxYear"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:DatingBasis"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:TextKjv"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:TextEsv"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:EsvNote"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:TextBsb"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:TextNet"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:BsbNote"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:NetNote"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-text:VerseId",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Verse Id",
+      "rdfs:comment": "OSIS verse id, e.g. Gen.1.1. Use it to join, never the reference label.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-text:VerseNumber",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Verse Number",
+      "rdfs:comment": "Verse number within the chapter.",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-text:VerseSort",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Verse Sort",
+      "rdfs:comment": "Canonical sort key BBCCCVVV, e.g. 1001001 for Genesis 1:1.",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-text:VerseText",
+      "@type": "owl:Class",
+      "rdfs:label": "Verse Text",
+      "rdfs:comment": "The text of a verse in one translation, for when more than KJV is loaded (KJV is also on Verse.TextKjv).",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:Translation"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:Text"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:License"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:Attribution"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-text:citedIn",
+      "@type": "owl:Class",
+      "rdfs:label": "cited in",
+      "rdfs:comment": "An earlier verse quoted in a New Testament verse (almost always Old Testament to New Testament), from the BSB's footnotes: 'Cited in ...' on the source verse, or the bare source reference on the New Testament verse. The BSB's 'see also' cross-references are not included.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-text:Verse"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-text:Verse"}}
+      ],
+      "inverseName": "cites",
+      "inverseProperty": "bible-text:cites",
+      "traversalProperty": "bible-text:citedIn/traversal"
+    },
+    {
+      "@id": "bible-text:citedIn/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "cited in",
+      "rdfs:domain": {"@id": "bible-text:Verse"},
+      "rdfs:range": {"@id": "bible-text:Verse"}
+    },
+    {
+      "@id": "bible-text:cites",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "cites",
+      "owl:inverseOf": {"@id": "bible-text:citedIn/traversal"}
+    },
+    {
+      "@id": "bible-text:hasNote",
+      "@type": "owl:Class",
+      "rdfs:label": "has note",
+      "rdfs:comment": "The verse carries this translation footnote.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-text:Verse"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-text:Note"}}
+      ],
+      "inverseName": "noteOn",
+      "inverseProperty": "bible-text:noteOn",
+      "traversalProperty": "bible-text:hasNote/traversal"
+    },
+    {
+      "@id": "bible-text:hasNote/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "has note",
+      "rdfs:domain": {"@id": "bible-text:Verse"},
+      "rdfs:range": {"@id": "bible-text:Note"}
+    },
+    {
+      "@id": "bible-text:hasText",
+      "@type": "owl:Class",
+      "rdfs:label": "has text",
+      "rdfs:comment": "Verse has this translation's text.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-text:Verse"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-text:VerseText"}}
+      ],
+      "inverseName": "textOf",
+      "inverseProperty": "bible-text:textOf",
+      "traversalProperty": "bible-text:hasText/traversal"
+    },
+    {
+      "@id": "bible-text:hasText/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "has text",
+      "rdfs:domain": {"@id": "bible-text:Verse"},
+      "rdfs:range": {"@id": "bible-text:VerseText"}
+    },
+    {
+      "@id": "bible-text:mentionedIn",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "mentionedIn",
+      "owl:inverseOf": {"@id": "bible-text:mentions/traversal"}
+    },
+    {
+      "@id": "bible-text:mentions",
+      "@type": "owl:Class",
+      "rdfs:label": "mentions",
+      "rdfs:comment": "Verse names the target explicitly (Theographic tagging, plus curated passages for unnamed people and curated spiritual beings). Pronouns and titles such as 'the king' are not linked.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-text:Verse"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-places:Place"}, {"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Godhead"}, {"@id": "bible-people:DivinePerson"}]
+            }
+          }
+        }
+      ],
+      "inverseName": "mentionedIn",
+      "inverseProperty": "bible-text:mentionedIn",
+      "traversalProperty": "bible-text:mentions/traversal"
+    },
+    {
+      "@id": "bible-text:mentions/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "mentions",
+      "rdfs:domain": {"@id": "bible-text:Verse"},
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-places:Place"}, {"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Godhead"}, {"@id": "bible-people:DivinePerson"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-text:noteOn",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "noteOn",
+      "owl:inverseOf": {"@id": "bible-text:hasNote/traversal"}
+    },
+    {
+      "@id": "bible-text:recordedIn",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "recordedIn",
+      "owl:inverseOf": {"@id": "bible-text:records/traversal"}
+    },
+    {
+      "@id": "bible-text:records",
+      "@type": "owl:Class",
+      "rdfs:label": "records",
+      "rdfs:comment": "Verse records this manifestation of God (e.g. John 20:14 records the risen Christ appearing to Mary Magdalene). Distinct from mentions, which is an explicit name mention.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-text:Verse"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Manifestation"}}
+      ],
+      "inverseName": "recordedIn",
+      "inverseProperty": "bible-text:recordedIn",
+      "traversalProperty": "bible-text:records/traversal"
+    },
+    {
+      "@id": "bible-text:records/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "records",
+      "rdfs:domain": {"@id": "bible-text:Verse"},
+      "rdfs:range": {"@id": "bible-people:Manifestation"}
+    },
+    {
+      "@id": "bible-text:textOf",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "textOf",
+      "owl:inverseOf": {"@id": "bible-text:hasText/traversal"}
+    },
+    {
+      "@id": "bible-text:writtenBy",
+      "@type": "owl:Class",
+      "rdfs:label": "written by",
+      "rdfs:comment": "Book is traditionally attributed to the person (see AuthorshipConfidence on the book).",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-text:Book"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-people:Person"}}
+      ],
+      "inverseName": "wrote",
+      "inverseProperty": "bible-text:wrote",
+      "traversalProperty": "bible-text:writtenBy/traversal"
+    },
+    {
+      "@id": "bible-text:writtenBy/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "written by",
+      "rdfs:domain": {"@id": "bible-text:Book"},
+      "rdfs:range": {"@id": "bible-people:Person"}
+    },
+    {
+      "@id": "bible-text:wrote",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "wrote",
+      "owl:inverseOf": {"@id": "bible-text:writtenBy/traversal"}
+    }
+  ]
+}

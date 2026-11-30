@@ -1,0 +1,202 @@
+[
+  {
+    "id": "verse-mentions-people",
+    "name": "Verse mentions people",
+    "type": "urn:atlas:ontology:bible-text:mentions",
+    "instanceId": "mentions-[VB]-[VC]-[VV]-[X]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/VersePeople/ALL",
+        "transforms": {
+          "verse_id": {
+            "regex": "^(?\u003CVB\u003E[^.]\u002B)\\.(?\u003CVC\u003E\\d\u002B)\\.(?\u003CVV\u003E\\d\u002B)$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "VB",
+        "data": "[p.VB]",
+        "wrap": false
+      },
+      {
+        "name": "VC",
+        "data": "[p.VC]",
+        "wrap": false
+      },
+      {
+        "name": "VV",
+        "data": "[p.VV]",
+        "wrap": false
+      },
+      {
+        "name": "X",
+        "data": "[p.person_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Book.[VB].[VC].[VV]",
+    "target": "Bible.Person.[X]"
+  },
+  {
+    "id": "verse-mentions-places",
+    "name": "Verse mentions places",
+    "type": "urn:atlas:ontology:bible-text:mentions",
+    "instanceId": "mentions-[VB]-[VC]-[VV]-[X]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/VersePlaces/ALL",
+        "transforms": {
+          "verse_id": {
+            "regex": "^(?\u003CVB\u003E[^.]\u002B)\\.(?\u003CVC\u003E\\d\u002B)\\.(?\u003CVV\u003E\\d\u002B)$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "VB",
+        "data": "[p.VB]",
+        "wrap": false
+      },
+      {
+        "name": "VC",
+        "data": "[p.VC]",
+        "wrap": false
+      },
+      {
+        "name": "VV",
+        "data": "[p.VV]",
+        "wrap": false
+      },
+      {
+        "name": "X",
+        "data": "[p.place_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Book.[VB].[VC].[VV]",
+    "target": "Bible.Place.[X]"
+  },
+  {
+    "id": "verse-mentions-beings",
+    "name": "Verse mentions beings",
+    "type": "urn:atlas:ontology:bible-text:mentions",
+    "instanceId": "mentions-[VB]-[VC]-[VV]-[X]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/VerseBeings/ALL",
+        "transforms": {
+          "verse_id": {
+            "regex": "^(?\u003CVB\u003E[^.]\u002B)\\.(?\u003CVC\u003E\\d\u002B)\\.(?\u003CVV\u003E\\d\u002B)$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "VB",
+        "data": "[p.VB]",
+        "wrap": false
+      },
+      {
+        "name": "VC",
+        "data": "[p.VC]",
+        "wrap": false
+      },
+      {
+        "name": "VV",
+        "data": "[p.VV]",
+        "wrap": false
+      },
+      {
+        "name": "X",
+        "data": "[p.being_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Book.[VB].[VC].[VV]",
+    "target": "Bible.Spirit.[X]"
+  },
+  {
+    "id": "verse-mentions-divine",
+    "name": "Verse mentions divine",
+    "type": "urn:atlas:ontology:bible-text:mentions",
+    "instanceId": "mentions-[VB]-[VC]-[VV]-[X]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/VerseDivine/ALL",
+        "transforms": {
+          "verse_id": {
+            "regex": "^(?\u003CVB\u003E[^.]\u002B)\\.(?\u003CVC\u003E\\d\u002B)\\.(?\u003CVV\u003E\\d\u002B)$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "VB",
+        "data": "[p.VB]",
+        "wrap": false
+      },
+      {
+        "name": "VC",
+        "data": "[p.VC]",
+        "wrap": false
+      },
+      {
+        "name": "VV",
+        "data": "[p.VV]",
+        "wrap": false
+      },
+      {
+        "name": "X",
+        "data": "[p.divine_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Book.[VB].[VC].[VV]",
+    "target": "Bible.Divine.[X]"
+  },
+  {
+    "id": "verse-records-manifestations",
+    "name": "Verse records Manifestation",
+    "type": "urn:atlas:ontology:bible-text:records",
+    "instanceId": "records-[VB]-[VC]-[VV]-[X]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/VerseManifestations/ALL",
+        "transforms": {
+          "verse_id": {
+            "regex": "^(?\u003CVB\u003E[^.]\u002B)\\.(?\u003CVC\u003E\\d\u002B)\\.(?\u003CVV\u003E\\d\u002B)$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "VB",
+        "data": "[p.VB]",
+        "wrap": false
+      },
+      {
+        "name": "VC",
+        "data": "[p.VC]",
+        "wrap": false
+      },
+      {
+        "name": "VV",
+        "data": "[p.VV]",
+        "wrap": false
+      },
+      {
+        "name": "X",
+        "data": "[p.manifestation_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Book.[VB].[VC].[VV]",
+    "target": "Bible.Divine.[X]"
+  }
+]

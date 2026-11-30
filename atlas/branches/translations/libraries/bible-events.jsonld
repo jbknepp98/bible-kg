@@ -1,0 +1,306 @@
+{
+  "@context": [
+    "atlas-core.jsonld",
+    "bible-people.jsonld",
+    "bible-places.jsonld",
+    "bible-text.jsonld",
+    "atlas-common.jsonld",
+    {
+      "bible-events": "urn:atlas:ontology:bible-events:"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "urn:atlas:ontology:bible-events",
+      "@type": "owl:Ontology",
+      "rdfs:label": "bible-events Library",
+      "rdfs:comment": "Events of biblical history (from Theographic Bible Metadata, CC BY-SA 4.0): when they happened (approximate, Ussher-based chronology), the verses that record them, who was involved, where they took place, and how they nest and follow one another."
+    },
+    {
+      "@id": "bible-events:Duration",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Duration",
+      "rdfs:comment": "Length of the event as given by the source: e.g. 1D (one day), 7D, 2Y, 110Y.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-events:EndLabel",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "End",
+      "rdfs:comment": "Readable end year.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-events:EndYear",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "End Year",
+      "rdfs:comment": "Year the event ended: StartYear plus its duration in whole years (events of days or months end in the same year).",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-events:Event",
+      "@type": "owl:Class",
+      "rdfs:label": "Event",
+      "rdfs:comment": "An event in biblical history (e.g. Joseph sold to Egypt, the Crucifixion and Burial). attestedIn links it to the verses that record it, involves to the people, spiritual beings and God involved, occurredAt to where it happened; subEventOf nests it in a larger event and follows orders it on the timeline. Dates are approximate (Ussher-based).",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:NodeBase"},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-events:EventId"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:DisplayName"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-events:StartYear"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-events:EndYear"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-events:StartLabel"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-events:EndLabel"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-events:StartDate"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-events:Duration"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-events:SortKey"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-events:Notes"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-text:DatingBasis"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:VerseCount"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        },
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "bible-people:FirstReference"},
+          "owl:minCardinality": {"@type": "xsd:nonNegativeInteger", "@value": "0"}
+        }
+      ]
+    },
+    {
+      "@id": "bible-events:EventId",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Event Id",
+      "rdfs:comment": "Stable event key, e.g. event_105 (Theographic eventID 105).",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-events:Notes",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Notes",
+      "rdfs:comment": "Notes from the source, where given.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-events:SortKey",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Sort Key",
+      "rdfs:comment": "Fractional year for ordering events on a timeline.",
+      "rdfs:range": {"@id": "xsd:double"}
+    },
+    {
+      "@id": "bible-events:StartDate",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Start Date",
+      "rdfs:comment": "Exact ISO date where the source gives one (50 New Testament events, e.g. 0030-04-04 for the crucifixion); empty otherwise.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-events:StartLabel",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Start",
+      "rdfs:comment": "Readable start year, e.g. 1727 BC, AD 30.",
+      "rdfs:range": {"@id": "xsd:string"}
+    },
+    {
+      "@id": "bible-events:StartYear",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:label": "Start Year",
+      "rdfs:comment": "Year the event began (negative = BC). Approximate, from Theographic's Ussher-based chronology.",
+      "rdfs:range": {"@id": "xsd:integer"}
+    },
+    {
+      "@id": "bible-events:attestedIn",
+      "@type": "owl:Class",
+      "rdfs:label": "attested in",
+      "rdfs:comment": "The event is recorded in this verse: the evidence for it in the text.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-events:Event"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-text:Verse"}}
+      ],
+      "inverseName": "attests",
+      "inverseProperty": "bible-events:attests",
+      "traversalProperty": "bible-events:attestedIn/traversal"
+    },
+    {
+      "@id": "bible-events:attestedIn/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "attested in",
+      "rdfs:domain": {"@id": "bible-events:Event"},
+      "rdfs:range": {"@id": "bible-text:Verse"}
+    },
+    {
+      "@id": "bible-events:attests",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "attests",
+      "owl:inverseOf": {"@id": "bible-events:attestedIn/traversal"}
+    },
+    {
+      "@id": "bible-events:followedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "followedBy",
+      "owl:inverseOf": {"@id": "bible-events:follows/traversal"}
+    },
+    {
+      "@id": "bible-events:follows",
+      "@type": "owl:Class",
+      "rdfs:label": "follows",
+      "rdfs:comment": "The event comes after this predecessor in the source's timeline.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-events:Event"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-events:Event"}}
+      ],
+      "inverseName": "followedBy",
+      "inverseProperty": "bible-events:followedBy",
+      "traversalProperty": "bible-events:follows/traversal"
+    },
+    {
+      "@id": "bible-events:follows/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "follows",
+      "rdfs:domain": {"@id": "bible-events:Event"},
+      "rdfs:range": {"@id": "bible-events:Event"}
+    },
+    {
+      "@id": "bible-events:hasSubEvent",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "hasSubEvent",
+      "owl:inverseOf": {"@id": "bible-events:subEventOf/traversal"}
+    },
+    {
+      "@id": "bible-events:involvedIn",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "involvedIn",
+      "owl:inverseOf": {"@id": "bible-events:involves/traversal"}
+    },
+    {
+      "@id": "bible-events:involves",
+      "@type": "owl:Class",
+      "rdfs:label": "involves",
+      "rdfs:comment": "A person, spiritual being, or God / the Holy Spirit took part in the event.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-events:Event"}},
+        {
+          "@type": "owl:Restriction",
+          "owl:onProperty": {"@id": "atlas:Target"},
+          "owl:allValuesFrom": {
+            "@type": "owl:Class",
+            "owl:unionOf": {
+              "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Godhead"}, {"@id": "bible-people:DivinePerson"}]
+            }
+          }
+        }
+      ],
+      "inverseName": "involvedIn",
+      "inverseProperty": "bible-events:involvedIn",
+      "traversalProperty": "bible-events:involves/traversal"
+    },
+    {
+      "@id": "bible-events:involves/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "involves",
+      "rdfs:domain": {"@id": "bible-events:Event"},
+      "rdfs:range": {
+        "@type": "owl:Class",
+        "owl:unionOf": {
+          "@list": [{"@id": "bible-people:Person"}, {"@id": "bible-people:SpiritualBeing"}, {"@id": "bible-people:Godhead"}, {"@id": "bible-people:DivinePerson"}]
+        }
+      }
+    },
+    {
+      "@id": "bible-events:occurredAt",
+      "@type": "owl:Class",
+      "rdfs:label": "occurred at",
+      "rdfs:comment": "The event took place at this place.",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-events:Event"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-places:Place"}}
+      ],
+      "inverseName": "siteOf",
+      "inverseProperty": "bible-events:siteOf",
+      "traversalProperty": "bible-events:occurredAt/traversal"
+    },
+    {
+      "@id": "bible-events:occurredAt/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "occurred at",
+      "rdfs:domain": {"@id": "bible-events:Event"},
+      "rdfs:range": {"@id": "bible-places:Place"}
+    },
+    {
+      "@id": "bible-events:siteOf",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "siteOf",
+      "owl:inverseOf": {"@id": "bible-events:occurredAt/traversal"}
+    },
+    {
+      "@id": "bible-events:subEventOf",
+      "@type": "owl:Class",
+      "rdfs:label": "sub-event of",
+      "rdfs:comment": "The event is part of a larger event (e.g. a battle within a reign).",
+      "rdfs:subClassOf": [
+        {"@id": "atlas:RelationshipBase"},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Source"}, "owl:allValuesFrom": {"@id": "bible-events:Event"}},
+        {"@type": "owl:Restriction", "owl:onProperty": {"@id": "atlas:Target"}, "owl:allValuesFrom": {"@id": "bible-events:Event"}}
+      ],
+      "inverseName": "hasSubEvent",
+      "inverseProperty": "bible-events:hasSubEvent",
+      "traversalProperty": "bible-events:subEventOf/traversal"
+    },
+    {
+      "@id": "bible-events:subEventOf/traversal",
+      "@type": "owl:ObjectProperty",
+      "rdfs:label": "sub-event of",
+      "rdfs:domain": {"@id": "bible-events:Event"},
+      "rdfs:range": {"@id": "bible-events:Event"}
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "id": "person-bornIn",
+    "name": "Person bornIn Place",
+    "type": "urn:atlas:ontology:bible-places:bornIn",
+    "instanceId": "bornIn-[Pid]-[Plc]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/PersonPlaces/bornIn"
+      }
+    },
+    "map": [
+      {
+        "name": "Pid",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Plc",
+        "data": "[p.place_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Person.[Pid]",
+    "target": "Bible.Place.[Plc]"
+  },
+  {
+    "id": "person-diedIn",
+    "name": "Person diedIn Place",
+    "type": "urn:atlas:ontology:bible-places:diedIn",
+    "instanceId": "diedIn-[Pid]-[Plc]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/PersonPlaces/diedIn"
+      }
+    },
+    "map": [
+      {
+        "name": "Pid",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Plc",
+        "data": "[p.place_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Person.[Pid]",
+    "target": "Bible.Place.[Plc]"
+  },
+  {
+    "id": "person-visited",
+    "name": "Person visited Place",
+    "type": "urn:atlas:ontology:bible-places:visited",
+    "instanceId": "visited-[Pid]-[Plc]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/PersonPlaces/visited"
+      }
+    },
+    "map": [
+      {
+        "name": "Pid",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "Plc",
+        "data": "[p.place_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Person.[Pid]",
+    "target": "Bible.Place.[Plc]"
+  }
+]

@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "places-folder",
+    "name": "Places folder",
+    "type": "urn:atlas:ontology:atlas-common:Folder",
+    "instanceId": "Bible.Places",
+    "label": "Places"
+  },
+  {
+    "id": "bible-contains-places-folder",
+    "name": "Bible contains Places",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Bible-Places",
+    "source": "Bible",
+    "target": "Bible.Places"
+  },
+  {
+    "id": "places-both",
+    "name": "Places (coordinates: Both)",
+    "type": "urn:atlas:ontology:bible-places:Place",
+    "instanceId": "Bible.Place.[Id]",
+    "label": "[Nm]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Places/Both"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.place_id]",
+        "wrap": false
+      },
+      {
+        "name": "Nm",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceId",
+        "data": "[p.place_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.name]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "KjvName",
+        "data": "[p.kjv_name]",
+        "wrap": false
+      },
+      {
+        "name": "EsvName",
+        "data": "[p.esv_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "FeatureType",
+        "data": "[p.feature_type]",
+        "wrap": false
+      },
+      {
+        "name": "FeatureSubType",
+        "data": "[p.feature_sub_type]",
+        "wrap": false
+      },
+      {
+        "name": "LocationPrecision",
+        "data": "[p.location_precision]",
+        "wrap": false
+      },
+      {
+        "name": "IdentificationStatus",
+        "data": "[p.identification_status]",
+        "wrap": false
+      },
+      {
+        "name": "ModernName",
+        "data": "[p.modern_name]",
+        "wrap": false
+      },
+      {
+        "name": "ModernCountry",
+        "data": "[p.modern_country]",
+        "wrap": false
+      },
+      {
+        "name": "Notes",
+        "data": "[p.notes]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Summary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "Latitude",
+        "data": "[p.latitude]",
+        "wrap": false
+      },
+      {
+        "name": "Longitude",
+        "data": "[p.longitude]",
+        "wrap": false
+      },
+      {
+        "name": "CoordinateSource",
+        "data": "[p.coordinate_source]",
+        "wrap": false
+      },
+      {
+        "name": "OpenBibleLatitude",
+        "data": "[p.openbible_latitude]",
+        "wrap": false
+      },
+      {
+        "name": "OpenBibleLongitude",
+        "data": "[p.openbible_longitude]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-places:PlaceId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Name": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Name]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:KjvName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[KjvName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:EsvName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[EsvName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:FeatureType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FeatureType]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:FeatureSubType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FeatureSubType]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:LocationPrecision": [
+        {
+          "type": "StaticStrategy",
+          "value": "[LocationPrecision]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:IdentificationStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IdentificationStatus]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:ModernName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ModernName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:ModernCountry": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ModernCountry]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Notes": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Notes]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Summary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Summary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Latitude": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Latitude]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Longitude": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Longitude]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:CoordinateSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[CoordinateSource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:OpenBibleLatitude": [
+        {
+          "type": "StaticStrategy",
+          "value": "[OpenBibleLatitude]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:OpenBibleLongitude": [
+        {
+          "type": "StaticStrategy",
+          "value": "[OpenBibleLongitude]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "places-folder-contains-both",
+    "name": "Places folder contains Places (Both)",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Places-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Places/Both"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.place_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Places",
+    "target": "Bible.Place.[Id]"
+  },
+  {
+    "id": "places-theographic",
+    "name": "Places (coordinates: Theographic)",
+    "type": "urn:atlas:ontology:bible-places:Place",
+    "instanceId": "Bible.Place.[Id]",
+    "label": "[Nm]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Places/Theographic"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.place_id]",
+        "wrap": false
+      },
+      {
+        "name": "Nm",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceId",
+        "data": "[p.place_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.name]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "KjvName",
+        "data": "[p.kjv_name]",
+        "wrap": false
+      },
+      {
+        "name": "EsvName",
+        "data": "[p.esv_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "FeatureType",
+        "data": "[p.feature_type]",
+        "wrap": false
+      },
+      {
+        "name": "FeatureSubType",
+        "data": "[p.feature_sub_type]",
+        "wrap": false
+      },
+      {
+        "name": "LocationPrecision",
+        "data": "[p.location_precision]",
+        "wrap": false
+      },
+      {
+        "name": "IdentificationStatus",
+        "data": "[p.identification_status]",
+        "wrap": false
+      },
+      {
+        "name": "ModernName",
+        "data": "[p.modern_name]",
+        "wrap": false
+      },
+      {
+        "name": "ModernCountry",
+        "data": "[p.modern_country]",
+        "wrap": false
+      },
+      {
+        "name": "Notes",
+        "data": "[p.notes]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Summary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "Latitude",
+        "data": "[p.latitude]",
+        "wrap": false
+      },
+      {
+        "name": "Longitude",
+        "data": "[p.longitude]",
+        "wrap": false
+      },
+      {
+        "name": "CoordinateSource",
+        "data": "[p.coordinate_source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-places:PlaceId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Name": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Name]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:KjvName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[KjvName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:EsvName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[EsvName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:FeatureType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FeatureType]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:FeatureSubType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FeatureSubType]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:LocationPrecision": [
+        {
+          "type": "StaticStrategy",
+          "value": "[LocationPrecision]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:IdentificationStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IdentificationStatus]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:ModernName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ModernName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:ModernCountry": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ModernCountry]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Notes": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Notes]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Summary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Summary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Latitude": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Latitude]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Longitude": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Longitude]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:CoordinateSource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[CoordinateSource]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "places-folder-contains-theographic",
+    "name": "Places folder contains Places (Theographic)",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Places-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Places/Theographic"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.place_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Places",
+    "target": "Bible.Place.[Id]"
+  },
+  {
+    "id": "places-openbible",
+    "name": "Places (coordinates: OpenBible)",
+    "type": "urn:atlas:ontology:bible-places:Place",
+    "instanceId": "Bible.Place.[Id]",
+    "label": "[Nm]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Places/OpenBible"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.place_id]",
+        "wrap": false
+      },
+      {
+        "name": "Nm",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceId",
+        "data": "[p.place_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.name]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "KjvName",
+        "data": "[p.kjv_name]",
+        "wrap": false
+      },
+      {
+        "name": "EsvName",
+        "data": "[p.esv_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "FeatureType",
+        "data": "[p.feature_type]",
+        "wrap": false
+      },
+      {
+        "name": "FeatureSubType",
+        "data": "[p.feature_sub_type]",
+        "wrap": false
+      },
+      {
+        "name": "LocationPrecision",
+        "data": "[p.location_precision]",
+        "wrap": false
+      },
+      {
+        "name": "IdentificationStatus",
+        "data": "[p.identification_status]",
+        "wrap": false
+      },
+      {
+        "name": "ModernName",
+        "data": "[p.modern_name]",
+        "wrap": false
+      },
+      {
+        "name": "ModernCountry",
+        "data": "[p.modern_country]",
+        "wrap": false
+      },
+      {
+        "name": "Notes",
+        "data": "[p.notes]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Summary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      },
+      {
+        "name": "OpenBibleLatitude",
+        "data": "[p.openbible_latitude]",
+        "wrap": false
+      },
+      {
+        "name": "OpenBibleLongitude",
+        "data": "[p.openbible_longitude]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-places:PlaceId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Name": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Name]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:KjvName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[KjvName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:EsvName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[EsvName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:FeatureType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FeatureType]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:FeatureSubType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FeatureSubType]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:LocationPrecision": [
+        {
+          "type": "StaticStrategy",
+          "value": "[LocationPrecision]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:IdentificationStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IdentificationStatus]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:ModernName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ModernName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:ModernCountry": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ModernCountry]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Notes": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Notes]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Summary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Summary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:OpenBibleLatitude": [
+        {
+          "type": "StaticStrategy",
+          "value": "[OpenBibleLatitude]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:OpenBibleLongitude": [
+        {
+          "type": "StaticStrategy",
+          "value": "[OpenBibleLongitude]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "places-folder-contains-openbible",
+    "name": "Places folder contains Places (OpenBible)",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Places-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Places/OpenBible"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.place_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Places",
+    "target": "Bible.Place.[Id]"
+  },
+  {
+    "id": "places-none",
+    "name": "Places (coordinates: None)",
+    "type": "urn:atlas:ontology:bible-places:Place",
+    "instanceId": "Bible.Place.[Id]",
+    "label": "[Nm]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Places/None"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.place_id]",
+        "wrap": false
+      },
+      {
+        "name": "Nm",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "PlaceId",
+        "data": "[p.place_id]",
+        "wrap": false
+      },
+      {
+        "name": "Name",
+        "data": "[p.name]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "KjvName",
+        "data": "[p.kjv_name]",
+        "wrap": false
+      },
+      {
+        "name": "EsvName",
+        "data": "[p.esv_name]",
+        "wrap": false
+      },
+      {
+        "name": "AlsoKnownAs",
+        "data": "[p.also_known_as]",
+        "wrap": false
+      },
+      {
+        "name": "FeatureType",
+        "data": "[p.feature_type]",
+        "wrap": false
+      },
+      {
+        "name": "FeatureSubType",
+        "data": "[p.feature_sub_type]",
+        "wrap": false
+      },
+      {
+        "name": "LocationPrecision",
+        "data": "[p.location_precision]",
+        "wrap": false
+      },
+      {
+        "name": "IdentificationStatus",
+        "data": "[p.identification_status]",
+        "wrap": false
+      },
+      {
+        "name": "ModernName",
+        "data": "[p.modern_name]",
+        "wrap": false
+      },
+      {
+        "name": "ModernCountry",
+        "data": "[p.modern_country]",
+        "wrap": false
+      },
+      {
+        "name": "Notes",
+        "data": "[p.notes]",
+        "wrap": false
+      },
+      {
+        "name": "Testament",
+        "data": "[p.testament]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      },
+      {
+        "name": "Summary",
+        "data": "[p.summary]",
+        "wrap": false
+      },
+      {
+        "name": "SummarySource",
+        "data": "[p.summary_source]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-places:PlaceId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[PlaceId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Name": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Name]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:KjvName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[KjvName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:EsvName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[EsvName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:AlsoKnownAs": [
+        {
+          "type": "StaticStrategy",
+          "value": "[AlsoKnownAs]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:FeatureType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FeatureType]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:FeatureSubType": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FeatureSubType]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:LocationPrecision": [
+        {
+          "type": "StaticStrategy",
+          "value": "[LocationPrecision]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:IdentificationStatus": [
+        {
+          "type": "StaticStrategy",
+          "value": "[IdentificationStatus]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:ModernName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ModernName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:ModernCountry": [
+        {
+          "type": "StaticStrategy",
+          "value": "[ModernCountry]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Notes": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Notes]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:Testament": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Testament]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ],
+      "urn:atlas:ontology:bible-places:Summary": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Summary]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:SummarySource": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SummarySource]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "places-folder-contains-none",
+    "name": "Places folder contains Places (None)",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Places-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Places/None"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.place_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Places",
+    "target": "Bible.Place.[Id]"
+  },
+  {
+    "id": "place-partOf",
+    "name": "Place partOf Place",
+    "type": "urn:atlas:ontology:bible-places:partOf",
+    "instanceId": "partOf-[F]-[To]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/PlaceRelations/partOf"
+      }
+    },
+    "map": [
+      {
+        "name": "F",
+        "data": "[p.from_place_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[p.to_place_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Place.[F]",
+    "target": "Bible.Place.[To]"
+  },
+  {
+    "id": "place-near",
+    "name": "Place near Place",
+    "type": "urn:atlas:ontology:bible-places:near",
+    "instanceId": "near-[F]-[To]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/PlaceRelations/near"
+      }
+    },
+    "map": [
+      {
+        "name": "F",
+        "data": "[p.from_place_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[p.to_place_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Place.[F]",
+    "target": "Bible.Place.[To]"
+  },
+  {
+    "id": "place-sameAs",
+    "name": "Place sameAs Place",
+    "type": "urn:atlas:ontology:atlas-common:sameAs",
+    "instanceId": "sameAs-[F]-[To]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/PlaceRelations/sameAs"
+      }
+    },
+    "map": [
+      {
+        "name": "F",
+        "data": "[p.from_place_id]",
+        "wrap": false
+      },
+      {
+        "name": "To",
+        "data": "[p.to_place_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Place.[F]",
+    "target": "Bible.Place.[To]"
+  }
+]

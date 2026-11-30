@@ -1,0 +1,352 @@
+[
+  {
+    "id": "events-folder",
+    "name": "Events folder",
+    "type": "urn:atlas:ontology:atlas-common:Folder",
+    "instanceId": "Bible.Events",
+    "label": "Events"
+  },
+  {
+    "id": "bible-contains-events-folder",
+    "name": "Bible contains Events",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Bible-Events",
+    "source": "Bible",
+    "target": "Bible.Events"
+  },
+  {
+    "id": "events",
+    "name": "Events",
+    "type": "urn:atlas:ontology:bible-events:Event",
+    "instanceId": "Bible.Event.[Id]",
+    "label": "[Nm]",
+    "description": "One instance per row of bible.v_atlas_event via Connect (bible-pg/Events).",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Events"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.event_id]",
+        "wrap": false
+      },
+      {
+        "name": "Nm",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "EventId",
+        "data": "[p.event_id]",
+        "wrap": false
+      },
+      {
+        "name": "DisplayName",
+        "data": "[p.display_name]",
+        "wrap": false
+      },
+      {
+        "name": "StartYear",
+        "data": "[p.start_year]",
+        "wrap": false
+      },
+      {
+        "name": "EndYear",
+        "data": "[p.end_year]",
+        "wrap": false
+      },
+      {
+        "name": "StartLabel",
+        "data": "[p.start_label]",
+        "wrap": false
+      },
+      {
+        "name": "EndLabel",
+        "data": "[p.end_label]",
+        "wrap": false
+      },
+      {
+        "name": "StartDate",
+        "data": "[p.start_date]",
+        "wrap": false
+      },
+      {
+        "name": "Duration",
+        "data": "[p.duration]",
+        "wrap": false
+      },
+      {
+        "name": "SortKey",
+        "data": "[p.sort_key]",
+        "wrap": false
+      },
+      {
+        "name": "Notes",
+        "data": "[p.notes]",
+        "wrap": false
+      },
+      {
+        "name": "DatingBasis",
+        "data": "[p.dating_basis]",
+        "wrap": false
+      },
+      {
+        "name": "VerseCount",
+        "data": "[p.verse_count]",
+        "wrap": false
+      },
+      {
+        "name": "FirstReference",
+        "data": "[p.first_reference]",
+        "wrap": false
+      }
+    ],
+    "properties": {
+      "urn:atlas:ontology:bible-events:EventId": [
+        {
+          "type": "StaticStrategy",
+          "value": "[EventId]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:DisplayName": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DisplayName]"
+        }
+      ],
+      "urn:atlas:ontology:bible-events:StartYear": [
+        {
+          "type": "StaticStrategy",
+          "value": "[StartYear]"
+        }
+      ],
+      "urn:atlas:ontology:bible-events:EndYear": [
+        {
+          "type": "StaticStrategy",
+          "value": "[EndYear]"
+        }
+      ],
+      "urn:atlas:ontology:bible-events:StartLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[StartLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-events:EndLabel": [
+        {
+          "type": "StaticStrategy",
+          "value": "[EndLabel]"
+        }
+      ],
+      "urn:atlas:ontology:bible-events:StartDate": [
+        {
+          "type": "StaticStrategy",
+          "value": "[StartDate]"
+        }
+      ],
+      "urn:atlas:ontology:bible-events:Duration": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Duration]"
+        }
+      ],
+      "urn:atlas:ontology:bible-events:SortKey": [
+        {
+          "type": "StaticStrategy",
+          "value": "[SortKey]"
+        }
+      ],
+      "urn:atlas:ontology:bible-events:Notes": [
+        {
+          "type": "StaticStrategy",
+          "value": "[Notes]"
+        }
+      ],
+      "urn:atlas:ontology:bible-text:DatingBasis": [
+        {
+          "type": "StaticStrategy",
+          "value": "[DatingBasis]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:VerseCount": [
+        {
+          "type": "StaticStrategy",
+          "value": "[VerseCount]"
+        }
+      ],
+      "urn:atlas:ontology:bible-people:FirstReference": [
+        {
+          "type": "StaticStrategy",
+          "value": "[FirstReference]"
+        }
+      ]
+    }
+  },
+  {
+    "id": "events-folder-contains-events",
+    "name": "Events folder contains Events",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Events-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Events"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.event_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Events",
+    "target": "Bible.Event.[Id]"
+  },
+  {
+    "id": "event-attested-in",
+    "name": "Event attested in Verse",
+    "type": "urn:atlas:ontology:bible-events:attestedIn",
+    "instanceId": "attestedIn-[Id]-[VB]-[VC]-[VV]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/EventVerses",
+        "transforms": {
+          "verse_id": {
+            "regex": "^(?\u003CVB\u003E[^.]\u002B)\\.(?\u003CVC\u003E\\d\u002B)\\.(?\u003CVV\u003E\\d\u002B)$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.event_id]",
+        "wrap": false
+      },
+      {
+        "name": "VB",
+        "data": "[p.VB]",
+        "wrap": false
+      },
+      {
+        "name": "VC",
+        "data": "[p.VC]",
+        "wrap": false
+      },
+      {
+        "name": "VV",
+        "data": "[p.VV]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Event.[Id]",
+    "target": "Bible.Book.[VB].[VC].[VV]"
+  },
+  {
+    "id": "event-involves",
+    "name": "Event involves participant",
+    "type": "urn:atlas:ontology:bible-events:involves",
+    "instanceId": "involves-[Id]-[Pid]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/EventParticipants"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.event_id]",
+        "wrap": false
+      },
+      {
+        "name": "Pid",
+        "data": "[p.participant_id]",
+        "wrap": false
+      },
+      {
+        "name": "Uri",
+        "data": "[p.participant_uri]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Event.[Id]",
+    "target": "[Uri]"
+  },
+  {
+    "id": "event-occurred-at",
+    "name": "Event occurred at Place",
+    "type": "urn:atlas:ontology:bible-events:occurredAt",
+    "instanceId": "occurredAt-[Id]-[Plc]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/EventPlaces"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.event_id]",
+        "wrap": false
+      },
+      {
+        "name": "Plc",
+        "data": "[p.place_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Event.[Id]",
+    "target": "Bible.Place.[Plc]"
+  },
+  {
+    "id": "event-sub-event-of",
+    "name": "Event is part of a larger Event",
+    "type": "urn:atlas:ontology:bible-events:subEventOf",
+    "instanceId": "subEventOf-[Id]-[O]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/EventRelations/SubEventOf"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.event_id]",
+        "wrap": false
+      },
+      {
+        "name": "O",
+        "data": "[p.other_event_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Event.[Id]",
+    "target": "Bible.Event.[O]"
+  },
+  {
+    "id": "event-follows",
+    "name": "Event follows Event",
+    "type": "urn:atlas:ontology:bible-events:follows",
+    "instanceId": "follows-[Id]-[O]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/EventRelations/Follows"
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.event_id]",
+        "wrap": false
+      },
+      {
+        "name": "O",
+        "data": "[p.other_event_id]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.Event.[Id]",
+    "target": "Bible.Event.[O]"
+  }
+]

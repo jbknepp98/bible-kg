@@ -1,0 +1,219 @@
+[
+  {
+    "id": "bible-root",
+    "name": "Bible",
+    "type": "urn:atlas:ontology:atlas-common:Folder",
+    "instanceId": "Bible",
+    "label": "Bible",
+    "description": "Root of the Bible people knowledge graph."
+  },
+  {
+    "id": "testaments",
+    "name": "Testaments",
+    "type": "urn:atlas:ontology:atlas-common:Folder",
+    "instanceId": "Bible.[T]Testament",
+    "label": "[T] Testament",
+    "map": [
+      {
+        "name": "T",
+        "data": "Old,New",
+        "wrap": false
+      }
+    ]
+  },
+  {
+    "id": "bible-contains-testaments",
+    "name": "Bible contains Testaments",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-Bible-[T]Testament",
+    "map": [
+      {
+        "name": "T",
+        "data": "Old,New",
+        "wrap": false
+      }
+    ],
+    "source": "Bible",
+    "target": "Bible.[T]Testament"
+  },
+  {
+    "id": "testament-contains-people",
+    "name": "Testament contains People",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-[T]Testament-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/People",
+        "transforms": {
+          "testament": {
+            "regex": "^(?\u003CT\u003EOld|New) Testament$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "T",
+        "data": "[p.T]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.[T]Testament",
+    "target": "Bible.Person.[Id]"
+  },
+  {
+    "id": "testament-contains-kings",
+    "name": "Testament contains Kings",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-[T]Testament-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Kings",
+        "transforms": {
+          "testament": {
+            "regex": "^(?\u003CT\u003EOld|New) Testament$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "T",
+        "data": "[p.T]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.[T]Testament",
+    "target": "Bible.Person.[Id]"
+  },
+  {
+    "id": "testament-contains-prophets",
+    "name": "Testament contains Prophets",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-[T]Testament-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Prophets",
+        "transforms": {
+          "testament": {
+            "regex": "^(?\u003CT\u003EOld|New) Testament$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "T",
+        "data": "[p.T]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.[T]Testament",
+    "target": "Bible.Person.[Id]"
+  },
+  {
+    "id": "testament-contains-priests",
+    "name": "Testament contains Priests",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-[T]Testament-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Priests",
+        "transforms": {
+          "testament": {
+            "regex": "^(?\u003CT\u003EOld|New) Testament$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "T",
+        "data": "[p.T]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.[T]Testament",
+    "target": "Bible.Person.[Id]"
+  },
+  {
+    "id": "testament-contains-judges",
+    "name": "Testament contains Judges",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-[T]Testament-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Judges",
+        "transforms": {
+          "testament": {
+            "regex": "^(?\u003CT\u003EOld|New) Testament$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "T",
+        "data": "[p.T]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.[T]Testament",
+    "target": "Bible.Person.[Id]"
+  },
+  {
+    "id": "testament-contains-apostles",
+    "name": "Testament contains Apostles",
+    "type": "urn:atlas:ontology:atlas-common:contains",
+    "instanceId": "contains-[T]Testament-[Id]",
+    "sources": {
+      "p": {
+        "bindingPath": "bible-pg/Apostles",
+        "transforms": {
+          "testament": {
+            "regex": "^(?\u003CT\u003EOld|New) Testament$"
+          }
+        }
+      }
+    },
+    "map": [
+      {
+        "name": "Id",
+        "data": "[p.person_id]",
+        "wrap": false
+      },
+      {
+        "name": "T",
+        "data": "[p.T]",
+        "wrap": false
+      }
+    ],
+    "source": "Bible.[T]Testament",
+    "target": "Bible.Person.[Id]"
+  }
+]
